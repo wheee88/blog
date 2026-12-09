@@ -5,9 +5,10 @@ permalink: /tags/
 description: "태그별로 모아 보기"
 ---
 
-<header class="page-header">
-  <h1 class="page-title">태그</h1>
-</header>
+<div class="section-head">
+  <h1 class="section-title">태그</h1>
+  <span class="section-count">{{ site.tags | size }}</span>
+</div>
 
 {% assign sorted_tags = site.tags | sort %}
 {% if sorted_tags.size == 0 %}
@@ -16,7 +17,7 @@ description: "태그별로 모아 보기"
 
 {% for tag in sorted_tags %}
 <section class="tag-group" id="{{ tag[0] | slugify: 'pretty' }}">
-  <h2>{{ tag[0] }} <span class="tag-count">{{ tag[1].size }}편</span></h2>
+  <h2>{{ tag[0] }} <span class="cat-count">{{ tag[1].size }}</span></h2>
   <ul class="tag-posts">
     {% for post in tag[1] %}
     <li>

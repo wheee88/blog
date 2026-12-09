@@ -14,9 +14,13 @@
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:locale" content="ko_KR">
-  <meta name="theme-color" content="#fbfaf7">
+  {% assign og_image = page.image | default: page.thumbnail | default: site.avatar %}
+  {% if og_image %}<meta property="og:image" content="{{ og_image | absolute_url }}">{% endif %}
+  {% if page.layout == 'post' %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
+  <meta name="theme-color" content="#f6f4ef">
 
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ site.avatar | relative_url }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -26,17 +30,32 @@
   <a class="skip-link" href="#content">본문으로</a>
 
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">
-        <span class="brand-title">{{ site.title }}</span>
-        <span class="brand-sub">{{ site.description }}</span>
+    <div class="wrap profile">
+      <a class="profile-avatar" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
+        <img src="{{ site.avatar | relative_url }}" alt="{{ site.title }} 프로필 그림" width="72" height="72">
       </a>
-      <nav class="site-nav" aria-label="주요 메뉴">
-        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>글</a>
+      <div class="profile-text">
+        <a class="profile-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <p class="profile-intro">{{ site.description }}</p>
+        <p class="profile-stats">
+          글 {{ site.posts | size }}
+          <span class="dot">·</span> 태그 {{ site.tags | size }}
+          {% if site.posts.size > 0 %}<span class="dot">·</span> {{ site.posts.last.date | date: '%Y.%m' }}부터{% endif %}
+        </p>
+      </div>
+    </div>
+
+    <nav class="cat-bar" aria-label="카테고리">
+      <div class="wrap cat-bar-inner">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>전체글</a>
+        {% for cat in site.menu.categories %}
+        {% assign cat_url = '/category/' | append: cat.slug | append: '/' %}
+        <a href="{{ cat_url | relative_url }}"{% if page.url == cat_url %} class="active" aria-current="page"{% endif %}>{{ cat.name }}</a>
+        {% endfor %}
         <a href="{{ '/tags/' | relative_url }}"{% if page.url contains '/tags' %} class="active" aria-current="page"{% endif %}>태그</a>
         <a href="{{ '/about/' | relative_url }}"{% if page.url contains '/about' %} class="active" aria-current="page"{% endif %}>소개</a>
-      </nav>
-    </div>
+      </div>
+    </nav>
   </header>
 
   <main id="content" class="wrap">

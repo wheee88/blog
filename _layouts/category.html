@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% assign cat_posts = site.categories[page.category_name] %}
+<div class="section-head">
+  <h1 class="section-title">{{ page.category_name }}</h1>
+  <span class="section-count">{{ cat_posts | size }}</span>
+</div>
+
+{% if page.description %}
+<p class="cat-desc">{{ page.description }}</p>
+{% endif %}
+
+{% include post_cards.html posts=cat_posts empty_text="아직 이 카테고리에 글이 없습니다. 곧 채워집니다." %}

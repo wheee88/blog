@@ -11,6 +11,20 @@ author:
   name: "wheee88"
   url: "https://github.com/wheee88"
 
+avatar: /assets/images/avatar.jpg
+
+# 상단 카테고리 메뉴 (왼쪽부터 노출)
+menu:
+  categories:
+    - name: 만들기
+      slug: making
+    - name: 육아
+      slug: parenting
+    - name: 일상
+      slug: daily
+    - name: 딴생각
+      slug: ideas
+
 # 빌드 설정
 markdown: kramdown
 highlighter: rouge
