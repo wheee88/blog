@@ -492,8 +492,18 @@ img {
 .post-body video {
   display: block;
   width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
   border-radius: 14px;
   background: #000;
+}
+
+.link-credit {
+  margin: -1.1em 0 1.6em;
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  text-align: right;
 }
 
 /* 링크 카드 (네이버 블로그 스타일) */
