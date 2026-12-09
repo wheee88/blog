@@ -1,0 +1,29 @@
+---
+layout: default
+title: 태그
+permalink: /tags/
+description: "태그별로 모아 보기"
+---
+
+<header class="page-header">
+  <h1 class="page-title">태그</h1>
+</header>
+
+{% assign sorted_tags = site.tags | sort %}
+{% if sorted_tags.size == 0 %}
+<p class="empty">아직 태그가 없습니다.</p>
+{% endif %}
+
+{% for tag in sorted_tags %}
+<section class="tag-group" id="{{ tag[0] | slugify: 'pretty' }}">
+  <h2>{{ tag[0] }} <span class="tag-count">{{ tag[1].size }}편</span></h2>
+  <ul class="tag-posts">
+    {% for post in tag[1] %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="date">{{ post.date | date: '%Y.%-m.%-d' }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
