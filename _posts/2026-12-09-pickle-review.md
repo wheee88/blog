@@ -25,8 +25,8 @@ thumbnail: /assets/images/pickle-01-character.jpg
   <figcaption>밤에 혼자 말 걸 상대가 생겼다. (사진: Pexels)</figcaption>
 </figure>
 
-“심심한데 나도 블로그나 할까” 했더니, 저장소를 만들고, 디자인을 잡고, 첫 글까지 써서 올려놨다.
-나는 손 하나 안 댔다.
+“심심한데 나도 블로그나 할까” 했더니, 세팅은 다 해놓고 나는 버튼 하나만 눌렀다.
+나머지는 알아서 했다.
 
 <figure>
   <img src="{{ '/assets/images/pickle-03-blog.jpg' | relative_url }}" alt="노트북 옆에서 열심히 타이핑하는 작은 캐릭터" width="1400" height="933" loading="lazy">
