@@ -27,6 +27,7 @@ thumbnail: /assets/images/duplo-01-dream.jpg
     <span class="link-card-url">printables.com</span>
   </span>
 </a>
+<p class="link-credit">사진·모델: Mav_ · Printables (CC BY-NC-SA 4.0)</p>
 
 ## 설계도는 이미 있다
 
