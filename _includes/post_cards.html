@@ -1,0 +1,27 @@
+{% if include.posts.size > 0 %}
+<ul class="card-list">
+  {% for post in include.posts %}
+  {% assign thumb = post.thumbnail | default: post.image %}
+  <li class="card">
+    <a class="card-link" href="{{ post.url | relative_url }}">
+      {% if thumb %}
+      <div class="card-thumb">
+        <img src="{{ thumb | relative_url }}" alt="{{ post.title | escape }}" loading="lazy" width="1400" height="933">
+      </div>
+      {% endif %}
+      <div class="card-body">
+        {% if post.category %}<span class="card-cat">{{ post.category }}</span>{% endif %}
+        <h2 class="card-title">{{ post.title }}</h2>
+        <p class="card-excerpt">{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 90 }}</p>
+        <p class="card-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%-m.%-d' }}</time>
+          {% if post.tags.size > 0 %}<span class="dot">·</span> {{ post.tags | join: ' · ' }}{% endif %}
+        </p>
+      </div>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty">{{ include.empty_text | default: "아직 쓴 글이 없습니다." }}</p>
+{% endif %}

@@ -1,21 +1,22 @@
 ---
 layout: default
 ---
+{% assign cover = page.image | default: page.thumbnail %}
 <article class="post">
   <header class="post-header">
-    {% if page.tags.size > 0 %}
-    <p class="post-kicker">
-      {% for tag in page.tags %}{{ tag }}{% unless forloop.last %} · {% endunless %}{% endfor %}
-    </p>
-    {% endif %}
+    {% if page.category %}<p class="post-kicker">{{ page.category }}</p>{% endif %}
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y년 %-m월 %-d일' }}</time>
+      {% if page.tags.size > 0 %}<span class="dot">·</span> {{ page.tags | join: ' · ' }}{% endif %}
     </p>
-    {% if page.description %}
-    <p class="post-deck">{{ page.description }}</p>
-    {% endif %}
   </header>
+
+  {% if cover %}
+  <figure class="post-cover">
+    <img src="{{ cover | relative_url }}" alt="{{ page.title | escape }}" width="1400" height="933">
+  </figure>
+  {% endif %}
 
   <div class="post-body">
     {{ content }}
@@ -30,18 +31,22 @@ layout: default
     </ul>
     {% endif %}
 
+    <div class="post-actions">
+      <a class="btn-list" href="{{ '/' | relative_url }}">목록으로</a>
+    </div>
+
     {% if page.previous or page.next %}
     <nav class="post-nav" aria-label="다른 글">
-      {% if page.previous %}
-      <a class="post-nav-item prev" href="{{ page.previous.url | relative_url }}">
-        <span class="post-nav-label">이전 글</span>
-        <span class="post-nav-title">{{ page.previous.title }}</span>
-      </a>
-      {% endif %}
       {% if page.next %}
-      <a class="post-nav-item next" href="{{ page.next.url | relative_url }}">
+      <a class="post-nav-item" href="{{ page.next.url | relative_url }}">
         <span class="post-nav-label">다음 글</span>
         <span class="post-nav-title">{{ page.next.title }}</span>
+      </a>
+      {% endif %}
+      {% if page.previous %}
+      <a class="post-nav-item" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav-label">이전 글</span>
+        <span class="post-nav-title">{{ page.previous.title }}</span>
       </a>
       {% endif %}
     </nav>

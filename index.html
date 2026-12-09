@@ -2,23 +2,9 @@
 layout: default
 title: null
 ---
-{% if site.posts.size == 0 %}
-<p class="empty">아직 쓴 글이 없습니다. 곧 올라옵니다.</p>
-{% else %}
-<ul class="post-list">
-  {% for post in site.posts %}
-  <li class="post-item">
-    <a class="post-item-link" href="{{ post.url | relative_url }}">
-      <span class="post-item-date">{{ post.date | date: '%Y.%-m.%-d' }}</span>
-      <h2 class="post-item-title">{{ post.title }}</h2>
-      <p class="post-item-excerpt">{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 110 }}</p>
-      {% if post.tags.size > 0 %}
-      <p class="post-item-tags">
-        {% for tag in post.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}
-      </p>
-      {% endif %}
-    </a>
-  </li>
-  {% endfor %}
-</ul>
-{% endif %}
+<div class="section-head">
+  <h1 class="section-title">전체 글</h1>
+  <span class="section-count">{{ site.posts | size }}</span>
+</div>
+
+{% include post_cards.html posts=site.posts empty_text="아직 쓴 글이 없습니다. 곧 올라옵니다." %}
