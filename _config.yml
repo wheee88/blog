@@ -1,0 +1,52 @@
+# 사이트 기본 정보
+title: "퇴근 후 딴생각"
+description: "연구 빼고 이것저것 적는 잡학 블로그"
+url: "https://wheee88.github.io"
+baseurl: "/blog"
+
+lang: ko
+timezone: Asia/Seoul
+
+author:
+  name: "wheee88"
+  url: "https://github.com/wheee88"
+
+# 빌드 설정
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
