@@ -25,7 +25,7 @@ thumbnail: /assets/images/night-01-tiptoe.jpg
   <figcaption>이 조명 하나 켜지는 순간부터가 진짜 하루다. (사진: Pexels)</figcaption>
 </figure>
 
-노트북을 열면 머릿속에 쌓아둔 것들이 하나씩 나온다. 만들다 만 리모컨, 안 산 부품, 내일 해볼 쓸데없는 실험. 옆에 맥주 한 캔이 있으면 더 좋다.
+노트북을 열면 머릿속에 쌓아둔 것들이 하나씩 나온다. 만들다 만 리모컨, 안 산 부품, 내일 해볼 쓸데없는 실험. 옆에 따뜻한 차 한 잔 두면 더 좋다.
 
 <figure>
   <img src="{{ '/assets/images/night-03-desk.jpg' | relative_url }}" alt="늦은 밤 스탠드 불빛 아래 놓인 노트북과 책상" width="1400" height="934" loading="lazy">
