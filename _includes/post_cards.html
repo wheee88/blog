@@ -1,23 +1,23 @@
 {% if include.posts.size > 0 %}
-<ul class="card-list">
+<ul class="post-list">
   {% for post in include.posts %}
   {% assign thumb = post.thumbnail | default: post.image %}
-  <li class="card">
-    <a class="card-link" href="{{ post.url | relative_url }}">
-      {% if thumb %}
-      <div class="card-thumb">
-        <img src="{{ thumb | relative_url }}" alt="{{ post.title | escape }}" loading="lazy" width="1400" height="933">
-      </div>
-      {% endif %}
-      <div class="card-body">
-        {% if post.category %}<span class="card-cat">{{ post.category }}</span>{% endif %}
-        <h2 class="card-title">{{ post.title }}</h2>
-        <p class="card-excerpt">{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 90 }}</p>
-        <p class="card-meta">
+  <li class="post-row">
+    <a class="post-row-link" href="{{ post.url | relative_url }}">
+      <span class="post-row-text">
+        {% if post.category %}<span class="post-row-cat">{{ post.category }}</span>{% endif %}
+        <span class="post-row-title">{{ post.title }}</span>
+        <span class="post-row-excerpt">{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 80 }}</span>
+        <span class="post-row-meta">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%-m.%-d' }}</time>
           {% if post.tags.size > 0 %}<span class="dot">·</span> {{ post.tags | join: ' · ' }}{% endif %}
-        </p>
-      </div>
+        </span>
+      </span>
+      {% if thumb %}
+      <span class="post-row-thumb">
+        <img src="{{ thumb | relative_url }}" alt="{{ post.title | escape }}" loading="lazy" width="200" height="200">
+      </span>
+      {% endif %}
     </a>
   </li>
   {% endfor %}

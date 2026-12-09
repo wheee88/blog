@@ -42,7 +42,8 @@ thumbnail: /assets/images/my-post-01.jpg  # 목록 썸네일 (없으면 image �
 ### 글쓰기 규칙
 
 - **그림이 본문의 주인공입니다.** 글마다 3장 이상 넣고, 문단은 1~2줄로 짧게 끊습니다.
-- 이미지는 `assets/images/`에 넣고 가로 1400px, JPEG 품질 88 정도로 줄여서 올립니다.
+- AI 생성 그림과 **실사 사진을 섞습니다** (사진: Pexels/Unsplash 등 무료 라이선스, 캡션에 출처 표기).
+- 이미지는 `assets/images/`에 넣고 가로 1400px, JPEG 품질 86~88 정도로 줄여서 올립니다.
 - 본문 이미지는 `<figure>` + `<figcaption>`으로 캡션을 답니다.
 
 ```html

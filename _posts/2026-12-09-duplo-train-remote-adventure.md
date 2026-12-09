@@ -17,6 +17,17 @@ thumbnail: /assets/images/duplo-01-dream.jpg
   <figcaption>아이는 기차를 좋아하고, 나는 리모컨을 좋아한다. 문제는 그 둘이 아직 안 이어진다는 것.</figcaption>
 </figure>
 
+<a class="link-card" href="https://www.printables.com/model/878210-remote-compatible-with-lego-duplo-train-using-esp3" target="_blank" rel="noopener">
+  <span class="link-card-thumb">
+    <img src="{{ '/assets/images/printables-duplo-thumb.jpg' | relative_url }}" alt="3D 프린팅된 듀플로 기차 리모컨" width="132" height="99" loading="lazy">
+  </span>
+  <span class="link-card-body">
+    <span class="link-card-title">Remote compatible with Lego Duplo Train using ESP32</span>
+    <span class="link-card-desc">Mav_ · Printables — 듀플로 기차를 ESP32 리모컨으로. 부품 목록부터 납땜 순서까지 다 있다.</span>
+    <span class="link-card-url">printables.com</span>
+  </span>
+</a>
+
 ## 설계도는 이미 있다
 
 부품만 사서 조립하면 되는 사람이었다. (아니다.)
@@ -44,6 +55,14 @@ ESP32 보드, 버튼 4개, 가변저항, 프린팅 파츠 12개. 펌웨어도 Gi
 아이가 있는 집에 납땜 작업장은 없다. 아내의 “안 돼”는 계산에 넣지도 않았다. 이미 정해진 값이다.
 
 한 시간 반 동안 머릿속에서 완성한 리모컨은, 결제 버튼 앞에서 조용히 접혔다.
+
+<figure>
+  <video controls playsinline muted loop preload="metadata" poster="{{ '/assets/images/duplo-video-poster.jpg' | relative_url }}" width="1280" height="720">
+    <source src="{{ '/assets/videos/duplo-phone-play.mp4' | relative_url }}" type="video/mp4">
+    브라우저가 영상을 지원하지 않습니다.
+  </video>
+  <figcaption>결국 폰으로 조종하는 걸 제일 좋아한다. (얼굴은 모자이크)</figcaption>
+</figure>
 
 <figure>
   <img src="{{ '/assets/images/duplo-04-mic.jpg' | relative_url }}" alt="장난감 마이크를 들고 노래하는 아이와 옆에 세워둔 장난감 기차" width="1400" height="933" loading="lazy">
