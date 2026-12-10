@@ -985,7 +985,10 @@ html[data-gate="open"] .gate {
   background: var(--card);
   color: var(--text);
   font: inherit;
+  /* iOS·안드로이드 기본 입력칸 모양을 지우고 위 스타일만 쓰게 한다. */
   font-size: 1rem;
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .gate-input:focus {
