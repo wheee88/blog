@@ -39,13 +39,7 @@ kramdown:
 
 permalink: /:year/:month/:day/:title/
 
-plugins:
-  - jekyll-feed
-  - jekyll-sitemap
-
-feed:
-  path: feed.xml
-
+# 검색엔진·피드 노출을 막기 위해 jekyll-feed / jekyll-sitemap 플러그인은 쓰지 않는다.
 defaults:
   - scope:
       path: ""
