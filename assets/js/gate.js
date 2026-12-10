@@ -9,7 +9,7 @@
   var root = document.documentElement;
   var gate = document.getElementById('gate');
   var form = document.getElementById('gate-form');
-  var input = document.getElementById('gate-password');
+  var input = document.getElementById('gate-entry');
   var error = document.getElementById('gate-error');
   var lockButton = document.getElementById('gate-lock');
   var submit = form ? form.querySelector('button[type="submit"]') : null;
