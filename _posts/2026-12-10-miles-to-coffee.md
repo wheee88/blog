@@ -13,10 +13,7 @@ thumbnail: /assets/images/mile-01-window.jpg
 
 1,546마일로는 어디도 못 간다. 국내선도 안 된다. 그런데 버리자니 아깝다.
 
-<figure>
-  <img src="{{ '/assets/images/mile-01-window.jpg' | relative_url }}" alt="비행기 창밖으로 보이는 날개와 구름" width="1400" height="933">
-  <figcaption>이 숫자로는 여기까지 못 간다. (사진: Pexels)</figcaption>
-</figure>
+이 숫자로는 저 구름 위까지 못 간다.
 
 마일샵을 열었다. 바꿀 수 있는 게 생각보다 많다. 눈에 들어온 건 버거 세트였다. 이 정도면 딱이지 싶었다.
 

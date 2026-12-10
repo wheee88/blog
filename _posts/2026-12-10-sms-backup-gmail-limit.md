@@ -13,11 +13,6 @@ thumbnail: /assets/images/sms-01-phone.jpg
 
 목적지는 Gmail. 주소 뒤에 `+sms`만 붙이면 같은 메일함으로 들어오면서 라벨로 따로 갈라진다. 이게 참 편한 꼼수다.
 
-<figure>
-  <img src="{{ '/assets/images/sms-01-phone.jpg' | relative_url }}" alt="문자 화면을 띄운 채 폰을 두 손으로 든 모습" width="1400" height="933">
-  <figcaption>옮겨두면 마음이 편할 것 같았다. (사진: Pexels)</figcaption>
-</figure>
-
 단축어를 열어 반복문을 짰다. 문자를 하나 읽고, 메일로 보내고, 다음 문자로. 말로는 한 줄인데 손으로는 한참 걸렸다.
 
 문제는 변수였다. 어디에 뭘 담았는지 헷갈려서 처음부터 다시 짠 게 세 번쯤 된다.
