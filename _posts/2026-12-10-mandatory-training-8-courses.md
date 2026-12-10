@@ -13,10 +13,7 @@ thumbnail: /assets/images/edu-01-night.jpg
 
 확인해 보니 8과목에 19시간. 숫자를 세고 한참 멍하니 앉아 있었다. 1년 내내 안내가 왔을 텐데, 나는 12월에 처음 열어본 셈이다.
 
-<figure>
-  <img src="{{ '/assets/images/edu-01-night.jpg' | relative_url }}" alt="늦은 저녁, 스탠드 불빛 아래 컴퓨터 앞에 앉은 사람의 뒷모습" width="1400" height="933">
-  <figcaption>19시간. 하루에 다 할 수 있는 양은 아니다. (사진: Pexels)</figcaption>
-</figure>
+19시간. 하루에 다 할 수 있는 양은 아니다.
 
 작년에는 탭을 여러 개 띄워 동시에 틀어놓고 딴일을 했다. 올해는 그게 안 됐다. 창을 하나 더 열면 진도가 멈춘다. 조금 똑똑해진 모양이다.
 
