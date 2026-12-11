@@ -72,9 +72,15 @@
 
     <section class="t-stats" id="stats"></section>
 
-    <div class="t-intro">{{ content }}</div>
+    <details class="t-intro">
+      <summary>이 공간에 대하여</summary>
+      <div class="t-intro-body">{{ content }}</div>
+    </details>
 
-    <nav class="t-days" id="days" aria-label="날짜"></nav>
+    <div class="t-bar">
+      <nav class="t-days" id="days" aria-label="날짜"></nav>
+      <div class="t-controls" id="controls"></div>
+    </div>
 
     <main class="t-stream" id="stream">
       <p class="t-empty">기록을 불러오는 중…</p>
