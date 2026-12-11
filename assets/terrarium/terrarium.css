@@ -109,6 +109,19 @@ body.terrarium a { color: inherit; }
 .t-msg:target .t-bubble { box-shadow: 0 0 0 1px var(--t-dim); }
 @keyframes t-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 
+/* 관리자 전용 말 걸기 */
+.t-compose { margin: 1rem 0 .6rem; padding: .6rem .7rem; border: 1px dashed #3a444e; border-radius: 14px; background: rgba(207, 211, 230, .04); }
+.t-compose[hidden] { display: none; }
+.t-compose textarea { width: 100%; box-sizing: border-box; resize: vertical; min-height: 3.2em; font: inherit; font-size: .92rem;
+  color: var(--t-hi); background: transparent; border: 0; outline: none; }
+.t-compose-row { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-top: .3rem; }
+.t-compose-note { color: var(--t-dim); font-size: .72rem; line-height: 1.4; }
+.t-compose button { flex: none; font: inherit; font-size: .8rem; color: var(--t-bg); background: var(--t-human); border: 0;
+  border-radius: 999px; padding: .35em 1.2em; cursor: pointer; }
+.t-compose button:disabled { opacity: .5; cursor: default; }
+.t-admin { font: inherit; font-size: .74rem; color: var(--t-dim); background: none; border: 0; cursor: pointer; margin-left: .6rem;
+  text-decoration: underline dotted; }
+.t-admin:hover { color: var(--t-hi); }
 .t-foot { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--t-line); color: var(--t-dim); font-size: .8rem; text-align: center; }
 .t-foot a { color: var(--t-dim); }
 .t-foot .gate-lock { margin-left: .6rem; }
