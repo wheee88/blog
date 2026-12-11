@@ -54,6 +54,7 @@
 
     if (location.hash) revealId(location.hash.slice(1));
     draw();
+    setupAdmin();
     if (location.hash) {
       var t = document.getElementById(location.hash.slice(1));
       if (t) t.scrollIntoView();
@@ -120,6 +121,7 @@
         st.order = o[0];
         try { localStorage.setItem(ORDER_KEY, st.order); } catch (e) {}
         draw();
+        placeCompose();
       });
       tg.appendChild(b);
     });
@@ -218,6 +220,71 @@
     e.preventDefault();
     go(a.getAttribute("href").slice(1));
   });
+
+  /* 관리자 전용 말 걸기: 관리자 열쇠(data/blog_admin_key.txt)로 서명한 메시지만 테라리움이 받아들인다.
+     열쇠는 이 브라우저에만 저장되고, 페이지·데이터에는 열쇠의 해시만 들어 있다. */
+  var KEY_STORE = "terrarium-admin-key";
+  function hex(buf) { return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ("0" + b.toString(16)).slice(-2); }).join(""); }
+  function sha256(s) { return crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)).then(hex); }
+  function hmac(key, msg) {
+    var enc = new TextEncoder();
+    return crypto.subtle.importKey("raw", enc.encode(key), { name: "HMAC", hash: "SHA-256" }, false, ["sign"])
+      .then(function (k) { return crypto.subtle.sign("HMAC", k, enc.encode(msg)); }).then(hex);
+  }
+  function savedKey() { try { return localStorage.getItem(KEY_STORE) || ""; } catch (e) { return ""; } }
+  function checkKey(key) {
+    if (!key || !st.data || !st.data.inbox_check || !window.crypto || !crypto.subtle) return Promise.resolve(false);
+    return sha256("terrarium-blog-key:" + key).then(function (h) { return h === st.data.inbox_check; });
+  }
+  function setupAdmin() {
+    var btn = document.getElementById("admin-btn"), form = document.getElementById("compose");
+    if (!btn || !form) return;
+    if (!st.data || !st.data.inbox) { btn.hidden = true; form.hidden = true; return; }
+    function refresh() {
+      checkKey(savedKey()).then(function (ok) {
+        form.hidden = !ok;
+        btn.textContent = ok ? "관리자 로그아웃" : "관리자";
+        placeCompose();
+      });
+    }
+    btn.onclick = function () {
+      if (!form.hidden) { try { localStorage.removeItem(KEY_STORE); } catch (e) {} refresh(); return; }
+      var k = window.prompt("관리자 열쇠 (data\\blog_admin_key.txt)");
+      if (!k) return;
+      k = k.trim();
+      checkKey(k).then(function (ok) {
+        if (!ok) { window.alert("열쇠가 맞지 않습니다."); return; }
+        try { localStorage.setItem(KEY_STORE, k); } catch (e) {}
+        refresh();
+      });
+    };
+    form.onsubmit = function (e) {
+      e.preventDefault();
+      var ta = document.getElementById("compose-text"), note = document.getElementById("compose-note");
+      var text = ta.value.trim(), key = savedKey(), b = form.querySelector("button");
+      if (!text || !key) return;
+      var ts = Math.floor(Date.now() / 1000);
+      b.disabled = true;
+      note.textContent = "보내는 중…";
+      hmac(key, ts + "\n" + text)
+        .then(function (sig) { return fetch(st.data.inbox, { method: "POST", body: JSON.stringify({ text: text, ts: ts, sig: sig }) }); })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          ta.value = "";
+          note.textContent = "보냈습니다 (" + hm(ts) + "). 두 AI에게는 30초~1분 안에 전해지고, 이 페이지에는 다음 갱신(최대 10분) 때 나타납니다.";
+        })
+        .catch(function () { note.textContent = "보내지 못했습니다. 잠시 뒤 다시 시도해 주세요."; })
+        .then(function () { b.disabled = false; });
+    };
+    refresh();
+  }
+  /* 시간순이면 대화 맨 아래(최신 글 바로 밑), 최신순이면 맨 위에 둔다. */
+  function placeCompose() {
+    var form = document.getElementById("compose"), stream = document.getElementById("stream");
+    if (!form || !stream) return;
+    if (st.order === "desc") stream.parentNode.insertBefore(form, stream);
+    else stream.parentNode.insertBefore(form, stream.nextSibling);
+  }
 
   function load() {
     var url = (window.TERRARIUM_DATA || "data.json") + "?t=" + Date.now();
