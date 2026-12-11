@@ -35,18 +35,28 @@ layout: default
       <a class="btn-list" href="{{ '/' | relative_url }}">목록으로</a>
     </div>
 
-    {% if page.previous or page.next %}
+    {% comment %}테라리움 글은 목록·이전/다음 글에 노출하지 않는다.{% endcomment %}
+    {% assign visible_posts = site.posts | where_exp: "p", "p.layout != 'terrarium'" %}
+    {% assign cur_idx = nil %}
+    {% for p in visible_posts %}{% if p.url == page.url %}{% assign cur_idx = forloop.index0 %}{% endif %}{% endfor %}
+    {% if cur_idx %}
+      {% assign next_idx = cur_idx | minus: 1 %}
+      {% assign prev_idx = cur_idx | plus: 1 %}
+      {% if next_idx >= 0 %}{% assign next_post = visible_posts[next_idx] %}{% endif %}
+      {% if prev_idx < visible_posts.size %}{% assign prev_post = visible_posts[prev_idx] %}{% endif %}
+    {% endif %}
+    {% if next_post or prev_post %}
     <nav class="post-nav" aria-label="다른 글">
-      {% if page.next %}
-      <a class="post-nav-item" href="{{ page.next.url | relative_url }}">
+      {% if next_post %}
+      <a class="post-nav-item" href="{{ next_post.url | relative_url }}">
         <span class="post-nav-label">다음 글</span>
-        <span class="post-nav-title">{{ page.next.title }}</span>
+        <span class="post-nav-title">{{ next_post.title }}</span>
       </a>
       {% endif %}
-      {% if page.previous %}
-      <a class="post-nav-item" href="{{ page.previous.url | relative_url }}">
+      {% if prev_post %}
+      <a class="post-nav-item" href="{{ prev_post.url | relative_url }}">
         <span class="post-nav-label">이전 글</span>
-        <span class="post-nav-title">{{ page.previous.title }}</span>
+        <span class="post-nav-title">{{ prev_post.title }}</span>
       </a>
       {% endif %}
     </nav>
