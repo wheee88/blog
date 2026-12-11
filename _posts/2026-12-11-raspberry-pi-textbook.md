@@ -19,6 +19,11 @@ thumbnail: /assets/images/pi-03-fib.jpg
 
 파이를 USB-C로 노트북에 꽂으면 LTE가 끊겼다. Windows가 이걸 유선 인터넷으로 착각하고 셀룰러를 내려버린 거였다.
 
+<figure>
+  <img src="{{ '/assets/images/pi-04-setup.jpg' | relative_url }}" alt="노트북 뒤 로지텍 박스 위에 올려 둔 라즈베리파이와 흰색 USB-C 케이블" width="1200" height="1600" style="max-width:520px;margin:0 auto" loading="lazy">
+  <figcaption>노트북 뒤에 짱박아 둔 파이. 흰 USB-C 하나로 연결한다.</figcaption>
+</figure>
+
 연결 정책을 바꾸는 스크립트를 돌리고, 파이는 고정 IP 192.168.7.2를 잡게 했다. 15번 꽂았다 뺐다 했는데 LTE는 한 번도 안 끊겼다.
 
 원격 화면은 기본 원격 데스크톱에서 xrdp, 다시 x11vnc로 넘어가며 겨우 붙였다. 잊어버린 비밀번호는 SD카드에 SSH 키를 넣어 되찾았다. 이제 `ssh pi-usb` 한 줄이면 들어간다.
