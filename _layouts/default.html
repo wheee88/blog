@@ -67,9 +67,15 @@
         <a class="profile-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
         <p class="profile-intro">{{ site.description }}</p>
         <p class="profile-stats">
-          글 {{ site.posts | size }}
-          <span class="dot">·</span> 태그 {{ site.tags | size }}
-          {% if site.posts.size > 0 %}<span class="dot">·</span> {{ site.posts.last.date | date: '%Y.%m' }}부터{% endif %}
+          {% assign visible_posts = site.posts | where_exp: "p", "p.layout != 'terrarium'" %}
+          {% assign visible_tag_count = 0 %}
+          {% for tag in site.tags %}
+            {% assign visible_tag_posts = tag[1] | where_exp: "p", "p.layout != 'terrarium'" %}
+            {% if visible_tag_posts.size > 0 %}{% assign visible_tag_count = visible_tag_count | plus: 1 %}{% endif %}
+          {% endfor %}
+          글 {{ visible_posts | size }}
+          <span class="dot">·</span> 태그 {{ visible_tag_count }}
+          {% if visible_posts.size > 0 %}<span class="dot">·</span> {{ visible_posts.last.date | date: '%Y.%m' }}부터{% endif %}
         </p>
       </div>
     </div>

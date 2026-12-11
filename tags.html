@@ -5,21 +5,29 @@ permalink: /tags/
 description: "태그별로 모아 보기"
 ---
 
+{% assign sorted_tags = site.tags | sort %}
+{% comment %}테라리움 글만 달고 있는 태그는 목록에서 뺀다.{% endcomment %}
+{% assign visible_tag_count = 0 %}
+{% for tag in sorted_tags %}
+  {% assign tag_posts = tag[1] | where_exp: "p", "p.layout != 'terrarium'" %}
+  {% if tag_posts.size > 0 %}{% assign visible_tag_count = visible_tag_count | plus: 1 %}{% endif %}
+{% endfor %}
 <div class="section-head">
   <h1 class="section-title">태그</h1>
-  <span class="section-count">{{ site.tags | size }}</span>
+  <span class="section-count">{{ visible_tag_count }}</span>
 </div>
 
-{% assign sorted_tags = site.tags | sort %}
-{% if sorted_tags.size == 0 %}
+{% if visible_tag_count == 0 %}
 <p class="empty">아직 태그가 없습니다.</p>
 {% endif %}
 
 {% for tag in sorted_tags %}
+{% assign tag_posts = tag[1] | where_exp: "p", "p.layout != 'terrarium'" %}
+{% if tag_posts.size > 0 %}
 <section class="tag-group" id="{{ tag[0] | slugify: 'pretty' }}">
-  <h2>{{ tag[0] }} <span class="cat-count">{{ tag[1].size }}</span></h2>
+  <h2>{{ tag[0] }} <span class="cat-count">{{ tag_posts.size }}</span></h2>
   <ul class="tag-posts">
-    {% for post in tag[1] %}
+    {% for post in tag_posts %}
     <li>
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
       <span class="date">{{ post.date | date: '%Y.%-m.%-d' }}</span>
@@ -27,4 +35,5 @@ description: "태그별로 모아 보기"
     {% endfor %}
   </ul>
 </section>
+{% endif %}
 {% endfor %}

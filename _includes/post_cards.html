@@ -1,6 +1,7 @@
-{% if include.posts.size > 0 %}
+{% assign card_posts = include.posts | where_exp: "p", "p.layout != 'terrarium'" %}
+{% if card_posts.size > 0 %}
 <ul class="post-list">
-  {% for post in include.posts %}
+  {% for post in card_posts %}
   {% assign thumb = post.thumbnail | default: post.image %}
   <li class="post-row">
     <a class="post-row-link" href="{{ post.url | relative_url }}">

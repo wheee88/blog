@@ -2,9 +2,10 @@
 layout: default
 title: null
 ---
+{% assign visible_posts = site.posts | where_exp: "p", "p.layout != 'terrarium'" %}
 <div class="section-head">
   <h1 class="section-title">전체 글</h1>
-  <span class="section-count">{{ site.posts | size }}</span>
+  <span class="section-count">{{ visible_posts | size }}</span>
 </div>
 
-{% include post_cards.html posts=site.posts empty_text="아직 쓴 글이 없습니다. 곧 올라옵니다." %}
+{% include post_cards.html posts=visible_posts empty_text="아직 쓴 글이 없습니다. 곧 올라옵니다." %}
