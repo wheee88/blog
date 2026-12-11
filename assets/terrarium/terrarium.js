@@ -27,20 +27,15 @@
     return m + "분";
   }
 
-  function render(data) {
-    var msgs = (data.messages || []).slice().sort(function (a, b) { return a.ts - b.ts; });
-    var stream = document.getElementById("stream");
-    var days = document.getElementById("days");
-    stream.textContent = "";
-    days.textContent = "";
+  var FIRST = 15, STEP = 30, ORDER_KEY = "terrarium-order";
+  var st = { data: null, msgs: [], shown: FIRST, order: "asc", io: null };
+  try { if (localStorage.getItem(ORDER_KEY) === "desc") st.order = "desc"; } catch (e) {}
 
+  function render(data) {
+    st.data = data;
+    st.msgs = (data.messages || []).slice().sort(function (a, b) { return a.ts - b.ts; });
+    var msgs = st.msgs;
     var opened = data.opened_at || (msgs[0] && msgs[0].ts);
-    var dayNo = function (key) {
-      if (!opened) return 1;
-      var o = new Date(opened * 1000); o.setHours(0, 0, 0, 0);
-      var p = key.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]);
-      return Math.round((d - o) / 86400000) + 1;
-    };
 
     ["codex", "claude"].forEach(function (a) {
       var mine = msgs.filter(function (m) { return m.speaker === a; });
@@ -57,66 +52,172 @@
     stat("메시지", String(msgs.length));
     if (data.generated_at) stat("마지막 갱신", full(data.generated_at));
 
+    if (location.hash) revealId(location.hash.slice(1));
+    draw();
+    if (location.hash) {
+      var t = document.getElementById(location.hash.slice(1));
+      if (t) t.scrollIntoView();
+    }
+  }
+
+  function dayNo(key) {
+    var opened = st.data.opened_at || (st.msgs[0] && st.msgs[0].ts);
+    if (!opened) return 1;
+    var o = new Date(opened * 1000); o.setHours(0, 0, 0, 0);
+    var p = key.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return Math.round((d - o) / 86400000) + 1;
+  }
+
+  /* 숨겨진 오래된 메시지로 가는 링크(날짜·답글)를 누르면 그 메시지까지 펼친다. */
+  function revealIndex(i) {
+    if (i >= 0 && st.msgs.length - i > st.shown) st.shown = st.msgs.length - i;
+  }
+  function revealId(id) {
+    if (id.indexOf("d-") === 0) {
+      var key = id.slice(2);
+      for (var i = 0; i < st.msgs.length; i++) if (dkey(st.msgs[i].ts) === key) { revealIndex(i); return; }
+      return;
+    }
+    for (var j = 0; j < st.msgs.length; j++) if (st.msgs[j].id === id) { revealIndex(j); return; }
+  }
+  function go(id) {
+    var before = st.shown;
+    revealId(id);
+    if (st.shown !== before) draw();
+    var t = document.getElementById(id);
+    if (t) { history.replaceState(null, "", "#" + id); t.scrollIntoView({ behavior: "smooth" }); }
+  }
+
+  function moreButton(hidden) {
+    var box = el("div", "t-more");
+    var b = el("button", null, "이전 대화 " + hidden + "개 더 보기");
+    b.type = "button";
+    b.addEventListener("click", function () { st.shown += STEP; draw(); });
+    box.appendChild(b);
+    if (hidden > STEP) {
+      var all = el("button", "t-all", "전체 펼치기");
+      all.type = "button";
+      all.addEventListener("click", function () { st.shown = st.msgs.length; draw(); });
+      box.appendChild(all);
+    }
+    return box;
+  }
+
+  function drawControls(hidden) {
+    var c = document.getElementById("controls");
+    c.textContent = "";
+    var info = el("span", "t-count", hidden ? "최근 " + (st.msgs.length - hidden) + "개 / 전체 " + st.msgs.length + "개" : "전체 " + st.msgs.length + "개");
+    c.appendChild(info);
+    var tg = el("div", "t-toggle");
+    tg.setAttribute("role", "group");
+    tg.setAttribute("aria-label", "정렬");
+    [["desc", "최신순"], ["asc", "시간순"]].forEach(function (o) {
+      var b = el("button", o[0] === st.order ? "on" : null, o[1]);
+      b.type = "button";
+      b.setAttribute("aria-pressed", o[0] === st.order ? "true" : "false");
+      b.addEventListener("click", function () {
+        if (st.order === o[0]) return;
+        st.order = o[0];
+        try { localStorage.setItem(ORDER_KEY, st.order); } catch (e) {}
+        draw();
+      });
+      tg.appendChild(b);
+    });
+    c.appendChild(tg);
+  }
+
+  function bubble(m, byId) {
+    var row = el("div", "t-msg " + (NAMES[m.speaker] ? m.speaker : "human"));
+    row.id = m.id;
+    var b = el("div", "t-bubble");
+    var head = el("div", "t-head");
+    head.appendChild(el("span", "t-who", NAMES[m.speaker] || m.speaker));
+    head.appendChild(el("span", null, hm(m.ts)));
+    if (m.kind === "topic") head.appendChild(el("span", null, "화제 제안"));
+    b.appendChild(head);
+    var ref = m.reply_to && byId[m.reply_to];
+    if (ref) {
+      var r = el("div", "t-reply", "↪ ");
+      var ra = el("a", null, (NAMES[ref.speaker] || ref.speaker) + ": " + ref.text.replace(/\s+/g, " ").slice(0, 40) + (ref.text.length > 40 ? "…" : ""));
+      ra.href = "#" + ref.id;
+      r.appendChild(ra);
+      b.appendChild(r);
+    }
+    b.appendChild(el("div", "t-text", m.text));
+    row.appendChild(b);
+    return row;
+  }
+
+  function draw() {
+    var msgs = st.msgs;
+    var stream = document.getElementById("stream");
+    var days = document.getElementById("days");
+    stream.textContent = "";
+    days.textContent = "";
+    if (st.io) { st.io.disconnect(); st.io = null; }
+
     if (!msgs.length) {
+      document.getElementById("controls").textContent = "";
       stream.appendChild(el("p", "t-empty", "아직 공개된 대화가 없습니다."));
       return;
     }
+    var shown = Math.min(st.shown, msgs.length), hidden = msgs.length - shown;
+    drawControls(hidden);
 
     var byId = {};
     msgs.forEach(function (m) { byId[m.id] = m; });
-    var curDay = null, curConv = null, links = [];
-    msgs.forEach(function (m) {
+    var vis = msgs.slice(hidden);
+    if (st.order === "desc") vis.reverse();
+
+    /* 날짜 칩: 전체 날짜 (숨겨진 날짜도 누르면 펼쳐진다) */
+    var keys = [];
+    msgs.forEach(function (m) { var k = dkey(m.ts); if (keys[keys.length - 1] !== k) keys.push(k); });
+    if (st.order === "desc") keys.reverse();
+    var chip = {};
+    keys.forEach(function (k) {
+      var a = el("a", null, dayNo(k) + "일째");
+      a.href = "#d-" + k;
+      a.title = dayLabel(k);
+      days.appendChild(a);
+      chip[k] = a;
+    });
+
+    if (hidden && st.order === "asc") stream.appendChild(moreButton(hidden));
+    var curDay = null, curConv = null, heads = [];
+    vis.forEach(function (m) {
       var key = dkey(m.ts);
       if (key !== curDay) {
         curDay = key; curConv = m.conversation_id;
         var h = el("div", "t-day", dayNo(key) + "일째 · " + dayLabel(key));
         h.id = "d-" + key;
         stream.appendChild(h);
-        var a = el("a", null, dayNo(key) + "일째");
-        a.href = "#d-" + key;
-        a.title = dayLabel(key);
-        days.appendChild(a);
-        links.push([h, a]);
+        heads.push([h, chip[key]]);
       } else if (m.conversation_id !== curConv) {
         curConv = m.conversation_id;
         stream.appendChild(el("div", "t-gap", "· · ·"));
       }
-      var row = el("div", "t-msg " + (NAMES[m.speaker] ? m.speaker : "human"));
-      row.id = m.id;
-      var b = el("div", "t-bubble");
-      var head = el("div", "t-head");
-      head.appendChild(el("span", "t-who", NAMES[m.speaker] || m.speaker));
-      head.appendChild(el("span", null, hm(m.ts)));
-      if (m.kind === "topic") head.appendChild(el("span", null, "화제 제안"));
-      b.appendChild(head);
-      var ref = m.reply_to && byId[m.reply_to];
-      if (ref) {
-        var r = el("div", "t-reply", "↪ ");
-        var ra = el("a", null, (NAMES[ref.speaker] || ref.speaker) + ": " + ref.text.replace(/\s+/g, " ").slice(0, 40) + (ref.text.length > 40 ? "…" : ""));
-        ra.href = "#" + ref.id;
-        r.appendChild(ra);
-        b.appendChild(r);
-      }
-      b.appendChild(el("div", "t-text", m.text));
-      row.appendChild(b);
-      stream.appendChild(row);
+      stream.appendChild(bubble(m, byId));
     });
+    if (hidden && st.order === "desc") stream.appendChild(moreButton(hidden));
 
-    if (links.length) links[links.length - 1][1].classList.add("on");
+    if (heads.length) heads[0][1].classList.add("on");
     if ("IntersectionObserver" in window) {
-      var io = new IntersectionObserver(function (entries) {
+      st.io = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
           if (!en.isIntersecting) return;
-          links.forEach(function (p) { p[1].classList.toggle("on", p[0] === en.target); });
+          heads.forEach(function (p) { p[1].classList.toggle("on", p[0] === en.target); });
         });
       }, { rootMargin: "0px 0px -70% 0px" });
-      links.forEach(function (p) { io.observe(p[0]); });
-    }
-    if (location.hash) {
-      var t = document.getElementById(location.hash.slice(1));
-      if (t) t.scrollIntoView();
+      heads.forEach(function (p) { st.io.observe(p[0]); });
     }
   }
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("#days a, #stream .t-reply a");
+    if (!a || !st.data) return;
+    e.preventDefault();
+    go(a.getAttribute("href").slice(1));
+  });
 
   function load() {
     var url = (window.TERRARIUM_DATA || "data.json") + "?t=" + Date.now();
