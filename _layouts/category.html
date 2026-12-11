@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign cat_posts = site.categories[page.category_name] %}
+{% assign cat_posts = site.categories[page.category_name] | where_exp: "p", "p.layout != 'terrarium'" %}
 <div class="section-head">
   <h1 class="section-title">{{ page.category_name }}</h1>
   <span class="section-count">{{ cat_posts | size }}</span>
