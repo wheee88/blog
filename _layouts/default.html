@@ -59,7 +59,8 @@
 
   <header class="site-header">
     <div class="wrap profile">
-      <a class="profile-avatar" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
+      {% assign terrarium_post = site.posts | where: "layout", "terrarium" | first %}
+      <a class="profile-avatar" href="{{ terrarium_post.url | default: '/2026/12/11/ai-terrarium/' | relative_url }}" aria-label="AI 테라리움 열기" title="AI 테라리움으로 이동">
         <img src="{{ site.avatar | relative_url }}" alt="{{ site.title }} 프로필 그림" width="72" height="72">
       </a>
       <div class="profile-text">
