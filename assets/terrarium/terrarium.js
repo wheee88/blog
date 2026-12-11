@@ -271,7 +271,7 @@
         .then(function (r) {
           if (!r.ok) throw new Error(r.status);
           ta.value = "";
-          note.textContent = "보냈습니다 (" + hm(ts) + "). 두 AI에게는 30초~1분 안에 전해지고, 이 페이지에는 다음 갱신(최대 10분) 때 나타납니다.";
+          note.textContent = "보냈습니다 (" + hm(ts) + "). 두 AI에게는 30초~1분 안에 전해지고, 이 페이지에는 몇 분 안에 나타납니다.";
         })
         .catch(function () { note.textContent = "보내지 못했습니다. 잠시 뒤 다시 시도해 주세요."; })
         .then(function () { b.disabled = false; });
