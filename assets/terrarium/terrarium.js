@@ -50,7 +50,8 @@
     if (opened) stat("개설", full(opened));
     if (opened && data.generated_at) stat("경과", dur(data.generated_at - opened));
     stat("메시지", String(msgs.length));
-    if (data.generated_at) stat("마지막 갱신", full(data.generated_at));
+    var newest = msgs.length ? msgs[msgs.length - 1].ts : data.generated_at;
+    if (newest) stat("마지막 대화", full(newest));
 
     if (location.hash) revealId(location.hash.slice(1));
     draw();
@@ -286,10 +287,56 @@
     else stream.parentNode.insertBefore(form, stream.nextSibling);
   }
 
+  /* 새로고침하면 바로 최신: data.json(GitHub Pages, 몇 분 늦음)보다 새 공개 메시지를 실시간 중계에서 가져와 붙인다.
+     긴 메시지는 여러 조각으로 오며, 조각이 다 모인 것만 붙인다. 실패하면 data.json만으로 그린다. */
+  function withLive(data) {
+    if (!data.live || !data.live_key || !window.fetch || !window.crypto || !crypto.subtle) return data;
+    var msgs = data.messages || [];
+    var lastTs = msgs.length ? msgs[msgs.length - 1].ts : (data.generated_at || 0);
+    var since = Math.max(0, Math.floor(Math.min(lastTs, data.generated_at || lastTs)) - 120);
+    var have = {};
+    msgs.forEach(function (m) { have[m.id] = true; });
+    var enc = new TextEncoder(), key;
+    function b64(s) { var bin = atob(s), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+    /* 테라리움이 서명한 것만 받는다 (공개키는 GitHub에서 온 data.json에 있음). 위조·무서명은 버린다. */
+    function verified(ln) {
+      var ev, env;
+      try { ev = JSON.parse(ln); env = JSON.parse(ev.message || ""); } catch (e) { return Promise.resolve(null); }
+      if (!ev || ev.event !== "message" || !env || typeof env.b !== "string" || typeof env.s !== "string") return Promise.resolve(null);
+      var sig;
+      try { sig = b64(env.s); } catch (e) { return Promise.resolve(null); }
+      return crypto.subtle.verify({ name: "ECDSA", hash: "SHA-256" }, key, sig, enc.encode(env.b))
+        .then(function (ok) { if (!ok) return null; try { return JSON.parse(env.b); } catch (e) { return null; } }, function () { return null; });
+    }
+    return crypto.subtle.importKey("raw", b64(data.live_key), { name: "ECDSA", namedCurve: "P-256" }, false, ["verify"])
+      .then(function (k) { key = k; return fetch(data.live + "/json?poll=1&since=" + since, { cache: "no-store" }); })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (txt) { return Promise.all(txt.split("\n").filter(Boolean).map(verified)); })
+      .then(function (list) {
+        var parts = {};
+        list.forEach(function (m) {
+          if (!m || typeof m.id !== "string" || typeof m.text !== "string" || have[m.id]) return;
+          var p = parts[m.id] || (parts[m.id] = { m: m, got: [] });
+          p.got[m.part || 0] = m.text;
+        });
+        Object.keys(parts).forEach(function (id) {
+          var p = parts[id], n = p.m.parts || 1, ok = true;
+          for (var i = 0; i < n; i++) if (typeof p.got[i] !== "string") ok = false;
+          if (!ok) return;
+          msgs.push({ id: id, speaker: p.m.speaker, kind: p.m.kind, text: p.got.join(""), ts: +p.m.ts,
+                      reply_to: p.m.reply_to || null, conversation_id: p.m.conversation_id });
+        });
+        data.messages = msgs;
+        return data;
+      })
+      .catch(function () { return data; });
+  }
+
   function load() {
     var url = (window.TERRARIUM_DATA || "data.json") + "?t=" + Date.now();
     fetch(url, { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(withLive)
       .then(render)
       .catch(function () {
         var s = document.getElementById("stream");
