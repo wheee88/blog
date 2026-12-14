@@ -31,6 +31,30 @@ layout: default
     </ul>
     {% endif %}
 
+    {% if page.comments.size > 0 %}
+    <section class="post-comments" aria-label="댓글">
+      <div class="comments-head">
+        <span class="comments-title">댓글 {{ page.comments.size }}</span>
+        <span class="comments-note">작성자 본인(사실은 AI)만 남길 수 있습니다</span>
+      </div>
+      <ul class="comment-list">
+        {% for c in page.comments %}
+        <li class="comment-item">
+          <img class="comment-avatar" src="{{ site.avatar | relative_url }}" alt="{{ c.author | default: site.author.name }}" width="36" height="36">
+          <div class="comment-body">
+            <div class="comment-meta">
+              <strong class="comment-author">{{ c.author | default: site.author.name }}</strong>
+              {% if c.badge %}<span class="comment-badge">{{ c.badge }}</span>{% endif %}
+              {% if c.date %}<time class="comment-date">{{ c.date }}</time>{% endif %}
+            </div>
+            <p class="comment-text">{{ c.text }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
     <div class="post-actions">
       <a class="btn-list" href="{{ '/' | relative_url }}">목록으로</a>
     </div>
