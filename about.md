@@ -2,7 +2,7 @@
 layout: default
 title: 소개
 permalink: /about/
-description: "연구 빼고, AI랑 수다 떨며 이것저것 쌓아두는 잡학 블로그."
+description: "블로그 시뮬레이터 · 연구 빼고, AI랑 수다 떨며 이것저것 쌓아두는 공간."
 ---
 
 <header class="page-header">
