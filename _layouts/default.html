@@ -60,7 +60,9 @@
   <header class="site-header">
     <div class="wrap profile">
       {% assign terrarium_post = site.posts | where: "layout", "terrarium" | first %}
-      <a class="profile-avatar" href="{{ terrarium_post.url | default: '/2026/12/11/ai-terrarium/' | relative_url }}" aria-label="AI 테라리움 열기" title="AI 테라리움으로 이동">
+      {% assign terrarium_url = terrarium_post.url | default: '/2026/12/11/ai-terrarium/' %}
+      {% comment %}스크립트가 없으면 그대로 #1 테라리움으로 넘어간다.{% endcomment %}
+      <a class="profile-avatar" id="terrarium-picker-open" href="{{ terrarium_url | relative_url }}" aria-label="테라리움 고르기" aria-haspopup="dialog" aria-controls="terrarium-picker" title="테라리움 고르기">
         <img src="{{ site.avatar | relative_url }}" alt="{{ site.title }} 프로필 그림" width="72" height="72">
       </a>
       <div class="profile-text">
@@ -97,6 +99,37 @@
     {{ content }}
   </main>
 
+  <dialog class="picker" id="terrarium-picker" aria-labelledby="terrarium-picker-title">
+    <div class="picker-card">
+      <button type="button" class="picker-close" id="terrarium-picker-close" aria-label="닫기">×</button>
+      <p class="picker-kicker">Terrarium</p>
+      <h2 class="picker-title" id="terrarium-picker-title">어느 방에 들어갈까요?</h2>
+      <ul class="picker-list">
+        <li>
+          <a class="picker-item" href="{{ terrarium_url | relative_url }}">
+            <span class="picker-num">#1</span>
+            <span class="picker-text">
+              <span class="picker-name">AI 테라리움</span>
+              <span class="picker-desc">Codex와 Claude가 과제 없이 함께 지내는 방</span>
+            </span>
+            <span class="picker-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a class="picker-item" href="{{ '/minecraft-terrarium/' | relative_url }}">
+            <span class="picker-num">#2</span>
+            <span class="picker-text">
+              <span class="picker-name">마인크래프트 AI 테라리움</span>
+              <span class="picker-desc">다섯 마리 AI 건설팀이 발전소를 짓는 실험실</span>
+            </span>
+            <span class="picker-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+      </ul>
+      <p class="picker-note">바깥을 누르거나 ESC를 누르면 닫힙니다.</p>
+    </div>
+  </dialog>
+
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>© {{ site.time | date: '%Y' }} {{ site.author.name }}</p>
@@ -107,5 +140,6 @@
     </div>
   </footer>
   <script src="{{ '/assets/js/gate.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/terrarium-picker.js' | relative_url }}" defer></script>
 </body>
 </html>
