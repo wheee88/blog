@@ -48,7 +48,7 @@ body.mc a { color: inherit; }
 .mc-h2 em { margin-left: auto; font-style: normal; font-size: .74rem; color: var(--mc-dim); }
 
 /* 현재 상태 */
-.mc-live { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.mc-live { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
 @media (max-width: 780px) { .mc-live { grid-template-columns: 1fr; } }
 
 .mc-shot { margin: 0; border: 1px solid var(--mc-line2); border-radius: 14px; overflow: hidden; background: #0d1116; }
@@ -72,17 +72,17 @@ body.mc a { color: inherit; }
 
 .mc-sub { margin: 1rem 0 .4rem; font-size: .74rem; letter-spacing: .12em; color: var(--mc-dim); text-transform: uppercase; }
 .mc-rows { list-style: none; margin: 0; padding: 0; }
-.mc-rows li { display: flex; align-items: baseline; gap: .5rem; padding: .34rem 0; border-bottom: 1px solid #161c22; font-size: .82rem; }
+.mc-rows li { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; padding: .34rem 0; border-bottom: 1px solid #161c22; font-size: .82rem; }
 .mc-rows li:last-child { border-bottom: 0; }
 .mc-rows .nm { color: var(--mc-hi); flex: 0 0 auto; }
 .mc-rows .st { font-size: .68rem; color: var(--mc-dim); border: 1px solid var(--mc-line2); border-radius: 999px; padding: 0 .55em; flex: 0 0 auto; white-space: nowrap; }
 .mc-rows .st.on { color: var(--mc-acc); border-color: rgba(62, 207, 192, .35); }
 .mc-rows .st.warn { color: var(--mc-warm); border-color: rgba(242, 166, 90, .35); }
-.mc-rows .tx { margin-left: auto; color: var(--mc-dim); font-size: .76rem; text-align: right; }
+.mc-rows .tx { margin-left: auto; color: var(--mc-dim); font-size: .76rem; text-align: right; min-width: 0; }
 .mc-rows .empty { color: #4a545d; font-size: .78rem; border-bottom: 0; padding: .3rem 0; display: block; }
 
 /* 로드맵 */
-.mc-phases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+.mc-phases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; align-items: start; }
 @media (max-width: 860px) { .mc-phases { grid-template-columns: 1fr; } }
 .mc-phase { border: 1px solid var(--mc-line2); border-radius: 14px; background: var(--mc-panel); padding: .8rem .85rem 1rem; }
 .mc-phase.now { border-color: rgba(62, 207, 192, .35); box-shadow: 0 0 30px rgba(62, 207, 192, .06); }

@@ -1,25 +1,25 @@
 {
-  "updated_at": null,
-  "phase": "Phase 1 · District 도시 + 전력망",
-  "note": "맥북 로컬 동기화 대기 중",
+  "updated_at": "2026-12-16T19:58:00+09:00",
+  "phase": "Phase 1 · District 전력망",
+  "note": "동기화 테스트 값입니다 (실제 아님)",
   "grid": {
-    "generation_kw": null,
-    "load_kw": null,
-    "ess_soc": null,
-    "blackout_count": null,
-    "state": null
+    "generation_kw": 1284.5,
+    "load_kw": 1102,
+    "ess_soc": 78,
+    "blackout_count": 2,
+    "state": "ENERGIZED"
   },
   "districts": [
-    {"name": "유틸리티", "status": null, "load_kw": null},
-    {"name": "주거", "status": null, "load_kw": null},
-    {"name": "상업", "status": null, "load_kw": null},
-    {"name": "행정", "status": null, "load_kw": null}
+    {"name": "유틸리티", "status": "ENERGIZED", "load_kw": 420, "capacity_kw": 600},
+    {"name": "주거", "status": "ENERGIZED", "load_kw": 310, "capacity_kw": 450},
+    {"name": "상업", "status": "OVERLOAD", "load_kw": 262, "capacity_kw": 240},
+    {"name": "행정", "status": "BLACKOUT", "load_kw": 110, "capacity_kw": 300}
   ],
   "bots": [
-    {"name": "ArchitectBot", "role": "설계", "task": null},
-    {"name": "MinerBot1", "role": "자재", "task": null},
-    {"name": "MinerBot2", "role": "자재", "task": null},
-    {"name": "BuilderBot1", "role": "시공", "task": null},
-    {"name": "BuilderBot2", "role": "시공", "task": null}
+    {"name": "ArchitectBot", "role": "설계", "task": "물류 창고 다음 공정 제안", "status": "BUILDING"},
+    {"name": "MinerBot1", "role": "자재", "task": "BuilderBot1 자재 보급", "status": "WORKING"},
+    {"name": "MinerBot2", "role": "자재", "task": "석재 채집", "status": "WORKING"},
+    {"name": "BuilderBot1", "role": "시공", "task": "물류 창고 서쪽 벽", "status": "BUILDING"},
+    {"name": "BuilderBot2", "role": "시공", "task": "물류 창고 지붕", "status": "BUILDING"}
   ]
 }
