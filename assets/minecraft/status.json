@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:34:23.926Z",
+  "generatedAt": "2026-12-16T16:45:00.718Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1195,8 +1195,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T16:34:16.561Z",
-    "timeOfDay": 17870,
+    "updatedAt": "2026-12-16T16:44:56.655Z",
+    "timeOfDay": 6670,
     "phase": 2,
     "completedPhases": [
       0,
@@ -1205,10 +1205,10 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
+      "solarKw": 717,
+      "solarFactor": 0.996,
       "essKw": 0,
-      "totalAvailableKw": 1050
+      "totalAvailableKw": 1767
     },
     "ess": {
       "socKwh": 1600,
@@ -1216,8 +1216,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 638,
-      "suppliedKw": 174
+      "demandKw": 851,
+      "suppliedKw": 209
     },
     "districts": [
       {
@@ -1235,9 +1235,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 174,
-        "loadPercent": 11.6,
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1301,9 +1301,9 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 464,
+        "demandKw": 642,
         "suppliedKw": 0,
-        "loadPercent": 58,
+        "loadPercent": 80.3,
         "status": "BLACKOUT",
         "reason": "보호계전기 TRIP",
         "trip": {
@@ -1333,8 +1333,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 174,
-        "loadPercent": 11.6,
+        "flowKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED"
       },
       {
@@ -1382,7 +1382,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 58,
+        "loadPercent": 80.3,
         "status": "BLACKOUT"
       },
       {
@@ -1429,8 +1429,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 61,
-        "loadPercent": 45.2,
+        "flowKw": 74,
+        "loadPercent": 54.8,
         "status": "ENERGIZED"
       },
       {
@@ -1453,8 +1453,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 16,
+        "loadPercent": 13.3,
         "status": "ENERGIZED"
       },
       {
@@ -1477,8 +1477,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 24,
-        "loadPercent": 20,
+        "flowKw": 29,
+        "loadPercent": 24.2,
         "status": "ENERGIZED"
       },
       {
@@ -1501,8 +1501,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 75,
-        "loadPercent": 45.5,
+        "flowKw": 90,
+        "loadPercent": 54.5,
         "status": "ENERGIZED"
       },
       {
@@ -1526,7 +1526,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 51.9,
+        "loadPercent": 71.9,
         "status": "BLACKOUT"
       },
       {
@@ -1550,7 +1550,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 51.9,
+        "loadPercent": 71.9,
         "status": "BLACKOUT"
       },
       {
@@ -1574,7 +1574,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 49.2,
+        "loadPercent": 67.5,
         "status": "BLACKOUT"
       },
       {
@@ -1719,7 +1719,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:34:14.862Z"
+      "updatedAt": "2026-12-16T16:44:59.987Z"
     },
     {
       "role": "BuilderBot1",
@@ -1729,12 +1729,12 @@
       "operationMode": "construction",
       "generation": 2,
       "completed": false,
-      "completedBlocks": 140,
+      "completedBlocks": 660,
       "assignedBlocks": 801,
-      "totalPlaced": 2449,
+      "totalPlaced": 2961,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:34:11.004Z"
+      "updatedAt": "2026-12-16T16:44:56.944Z"
     },
     {
       "role": "BuilderBot2",
@@ -1744,12 +1744,12 @@
       "operationMode": "construction",
       "generation": 2,
       "completed": false,
-      "completedBlocks": 100,
+      "completedBlocks": 720,
       "assignedBlocks": 852,
-      "totalPlaced": 2230,
+      "totalPlaced": 2840,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:33:37.578Z"
+      "updatedAt": "2026-12-16T16:44:56.856Z"
     },
     {
       "role": "MinerBot1",
@@ -1777,9 +1777,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 122,
-      "resets": 3,
-      "updatedAt": "2026-12-16T16:34:12.683Z"
+      "deliveries": 160,
+      "resets": 4,
+      "updatedAt": "2026-12-16T16:42:36.441Z"
     }
   ]
 }
