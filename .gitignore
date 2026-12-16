@@ -8,3 +8,4 @@ vendor/
 .DS_Store
 Thumbs.db
 node_modules/
+.mc-sync-state.json
