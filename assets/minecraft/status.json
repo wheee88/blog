@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:38:26.810Z",
+  "generatedAt": "2026-12-16T23:49:02.607Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1349,8 +1349,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T23:38:20.953Z",
-    "timeOfDay": 22750,
+    "updatedAt": "2026-12-16T23:49:01.031Z",
+    "timeOfDay": 11550,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1361,19 +1361,19 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
-      "essKw": -117,
-      "totalAvailableKw": 1050
+      "solarKw": 267,
+      "solarFactor": 0.371,
+      "essKw": 209,
+      "totalAvailableKw": 1526
     },
     "ess": {
-      "socKwh": 1398.2,
+      "socKwh": 1405.8,
       "capacityKwh": 1600,
-      "mode": "CHARGE"
+      "mode": "DISCHARGE"
     },
     "totals": {
-      "demandKw": 933,
-      "suppliedKw": 707
+      "demandKw": 1526,
+      "suppliedKw": 884
     },
     "districts": [
       {
@@ -1391,9 +1391,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 174,
-        "loadPercent": 11.6,
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1413,9 +1413,9 @@
           "z": 71
         },
         "capacityKw": 700,
-        "demandKw": 100,
-        "suppliedKw": 100,
-        "loadPercent": 14.3,
+        "demandKw": 330,
+        "suppliedKw": 330,
+        "loadPercent": 47.1,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1435,9 +1435,9 @@
           "z": 51
         },
         "capacityKw": 650,
-        "demandKw": 433,
-        "suppliedKw": 433,
-        "loadPercent": 66.6,
+        "demandKw": 345,
+        "suppliedKw": 345,
+        "loadPercent": 53.1,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1457,9 +1457,9 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 226,
+        "demandKw": 642,
         "suppliedKw": 0,
-        "loadPercent": 28.3,
+        "loadPercent": 80.3,
         "status": "BLACKOUT",
         "reason": "보호계전기 TRIP",
         "trip": {
@@ -1489,8 +1489,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 174,
-        "loadPercent": 11.6,
+        "flowKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED"
       },
       {
@@ -1513,8 +1513,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 433,
-        "loadPercent": 66.6,
+        "flowKw": 345,
+        "loadPercent": 53.1,
         "status": "ENERGIZED"
       },
       {
@@ -1538,7 +1538,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 28.3,
+        "loadPercent": 80.3,
         "status": "BLACKOUT"
       },
       {
@@ -1561,8 +1561,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 100,
-        "loadPercent": 14.3,
+        "flowKw": 330,
+        "loadPercent": 47.1,
         "status": "ENERGIZED"
       },
       {
@@ -1585,8 +1585,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 61,
-        "loadPercent": 45.2,
+        "flowKw": 74,
+        "loadPercent": 54.8,
         "status": "ENERGIZED"
       },
       {
@@ -1609,8 +1609,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 16,
+        "loadPercent": 13.3,
         "status": "ENERGIZED"
       },
       {
@@ -1633,8 +1633,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 24,
-        "loadPercent": 20,
+        "flowKw": 29,
+        "loadPercent": 24.2,
         "status": "ENERGIZED"
       },
       {
@@ -1657,8 +1657,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 75,
-        "loadPercent": 45.5,
+        "flowKw": 90,
+        "loadPercent": 54.5,
         "status": "ENERGIZED"
       },
       {
@@ -1682,7 +1682,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 25.3,
+        "loadPercent": 71.9,
         "status": "BLACKOUT"
       },
       {
@@ -1706,7 +1706,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 25.3,
+        "loadPercent": 71.9,
         "status": "BLACKOUT"
       },
       {
@@ -1730,7 +1730,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 24.2,
+        "loadPercent": 67.5,
         "status": "BLACKOUT"
       },
       {
@@ -1753,8 +1753,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 216,
-        "loadPercent": 60,
+        "flowKw": 173,
+        "loadPercent": 48.1,
         "status": "ENERGIZED"
       },
       {
@@ -1777,8 +1777,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 131,
-        "loadPercent": 60.1,
+        "flowKw": 104,
+        "loadPercent": 47.7,
         "status": "ENERGIZED"
       },
       {
@@ -1801,8 +1801,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 86,
-        "loadPercent": 60.1,
+        "flowKw": 68,
+        "loadPercent": 47.6,
         "status": "ENERGIZED"
       },
       {
@@ -1825,8 +1825,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 86,
-        "loadPercent": 20.1,
+        "flowKw": 285,
+        "loadPercent": 66.6,
         "status": "ENERGIZED"
       },
       {
@@ -1849,8 +1849,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 45,
+        "loadPercent": 37.5,
         "status": "ENERGIZED"
       }
     ],
@@ -1935,7 +1935,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T23:37:44.901Z"
+      "updatedAt": "2026-12-16T23:48:22.223Z"
     }
   ]
 }
