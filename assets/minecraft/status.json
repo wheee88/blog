@@ -1,0 +1,25 @@
+{
+  "updated_at": null,
+  "phase": "Phase 1 · District 도시 + 전력망",
+  "note": "맥북 로컬 동기화 대기 중",
+  "grid": {
+    "generation_kw": null,
+    "load_kw": null,
+    "ess_soc": null,
+    "blackout_count": null,
+    "state": null
+  },
+  "districts": [
+    {"name": "유틸리티", "status": null, "load_kw": null},
+    {"name": "주거", "status": null, "load_kw": null},
+    {"name": "상업", "status": null, "load_kw": null},
+    {"name": "행정", "status": null, "load_kw": null}
+  ],
+  "bots": [
+    {"name": "ArchitectBot", "role": "설계", "task": null},
+    {"name": "MinerBot1", "role": "자재", "task": null},
+    {"name": "MinerBot2", "role": "자재", "task": null},
+    {"name": "BuilderBot1", "role": "시공", "task": null},
+    {"name": "BuilderBot2", "role": "시공", "task": null}
+  ]
+}

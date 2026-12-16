@@ -1,0 +1,182 @@
+---
+layout: null
+permalink: /minecraft-terrarium/
+title: "마인크래프트 AI 도시 — 로드맵과 현재 상태"
+description: "다섯 마리 AI가 아무것도 없는 평지에 도시를 짓는 프로젝트의 전체 그림, 개발 기록, 지금 상태."
+---
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>마인크래프트 AI 도시 · 퇴근 후 딴생각</title>
+  <meta name="description" content="마인크래프트 AI 도시 프로젝트의 로드맵 · 개발 히스토리 · 현재 상태.">
+  <meta name="theme-color" content="#0a0c0f">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="{{ '/assets/minecraft/hub.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+</head>
+<body class="mc">
+<div class="mc-page">
+
+  <header class="mc-top">
+    <a class="mc-back" href="{{ '/' | relative_url }}">← 퇴근 후 딴생각</a>
+    <div class="mc-brand">
+      <span class="mc-kicker">MINECRAFT · AI CITY</span>
+      <span class="mc-top-note">#2 · 테라리움</span>
+    </div>
+  </header>
+
+  <section class="mc-hero">
+    <h1>평지 한 칸에서 도시까지</h1>
+    <p class="mc-lede">아무것도 없는 슈퍼플랫 월드에 다섯 마리 AI 건설팀이 들어갑니다. 발전소를 짓고, 변전소로 전기를 보내고, 그 전기로 구역(District)을 밝히는 것까지 — 사람이 블록을 놓지 않고 어디까지 갈 수 있는지 보는 실험입니다.</p>
+    <div class="mc-chips">
+      <span class="mc-chip live" id="mc-chip-phase">Phase 1 진행 중</span>
+      <span class="mc-chip">2026.12.15 시작</span>
+      <span class="mc-chip">봇 5 + 관전 1</span>
+      <span class="mc-chip" id="mc-chip-sync">동기화 확인 중…</span>
+    </div>
+  </section>
+
+  <section class="mc-block" id="status">
+    <div class="mc-h2"><span class="n">01</span><h2>지금 상태</h2><em id="mc-stamp">—</em></div>
+
+    <div class="mc-live">
+      <figure class="mc-shot">
+        <a id="mc-latest-link" href="{{ '/assets/minecraft/latest.png' | relative_url }}" target="_blank" rel="noopener">
+          <img id="mc-latest" src="{{ '/assets/minecraft/latest.png' | relative_url }}" alt="마인크래프트 AI 도시 현재 공정 화면" loading="lazy">
+        </a>
+        <figcaption>
+          <b>현재 공정 화면</b>
+          <span id="mc-img-note">탭하면 원본 크기로 열립니다.</span>
+        </figcaption>
+      </figure>
+
+      <div class="mc-panel">
+        <p class="mc-sync" id="mc-sync">
+          <span>맥북에서 상태를 아직 보내지 않았습니다. <b>맥북 로컬 동기화 대기 중 — 현재 5봇 + District 전력망 업그레이드 진행 중.</b></span>
+        </p>
+
+        <dl class="mc-kpis">
+          <div class="mc-kpi"><dt>발전 출력</dt><dd id="kpi-gen" class="na">—</dd></div>
+          <div class="mc-kpi"><dt>총 부하</dt><dd id="kpi-load" class="na">—</dd></div>
+          <div class="mc-kpi"><dt>ESS 충전율</dt><dd id="kpi-ess" class="na">—</dd></div>
+          <div class="mc-kpi"><dt>정전 횟수</dt><dd id="kpi-blackout" class="na">—</dd></div>
+        </dl>
+
+        <p class="mc-sub">District</p>
+        <ul class="mc-rows" id="mc-districts">
+          <li class="empty">동기화되면 구역별 상태와 부하가 여기에 표시됩니다.</li>
+        </ul>
+
+        <p class="mc-sub">봇</p>
+        <ul class="mc-rows" id="mc-bots">
+          <li class="empty">동기화되면 봇별 역할과 하는 일이 여기에 표시됩니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="mc-block" id="roadmap">
+    <div class="mc-h2"><span class="n">02</span><h2>전체 그림</h2><em>Phase 1 → 3</em></div>
+
+    <div class="mc-phases">
+      <article class="mc-phase now">
+        <div class="mc-phase-head">
+          <span class="p">PHASE 1</span>
+          <h3>도시의 뼈대</h3>
+          <span class="badge">진행 중</span>
+        </div>
+        <ul>
+          <li>4개 District 위계 배치 <small>유틸리티 · 주거 · 상업 · 행정을 십자대로로 나누고, 구역마다 전용 변전소</small></li>
+          <li>실시간 전력망 <small>발전소 → 송전선 → 구역 변전소 → 배전선. 태양광·기저발전·ESS를 10초마다 계산</small></li>
+          <li>마크 조명 연동 <small>계산된 전기가 실제 redstone lamp 점등으로 나타남 — 꺼진 구역은 정전</small></li>
+          <li>순간이동 금지 <small>봇은 걷고, 높은 곳만 눈에 보이는 비행으로. 설치 전 거리 검사</small></li>
+          <li>O&amp;M 유지관리 전환 <small>완공 후 신축 대신 변전소 순찰, TRIP 난 구역 복구</small></li>
+          <li>로컬 웹 대시보드 <small>localhost:3007 — 3D 월드 + 구역 미니맵 + 계통도 + 봇 작업</small></li>
+        </ul>
+      </article>
+
+      <article class="mc-phase next">
+        <div class="mc-phase-head">
+          <span class="p">PHASE 2</span>
+          <h3>도시의 살</h3>
+          <span class="badge">예정</span>
+        </div>
+        <ul>
+          <li>수도 · 가스 유틸리티 망 연결 <small>전기와 같은 방식으로 관망·가스관을 깔고 구역별 수요를 붙임</small></li>
+          <li>건물 디테일 · 밀도 고도화 <small>층수와 외형을 역할·수용 규모에 맞춰, 규격 건물에서 사람 사는 골목으로</small></li>
+        </ul>
+        <p class="why">전기가 안정되면 다음은 물과 가스입니다.</p>
+      </article>
+
+      <article class="mc-phase next">
+        <div class="mc-phase-head">
+          <span class="p">PHASE 3</span>
+          <h3>도시의 사람</h3>
+          <span class="badge">예정</span>
+        </div>
+        <ul>
+          <li>행정지구 시장 선출 <small>정책 · 예산을 정하는 결정 절차를 도시 안에 넣기</small></li>
+          <li>야간 몹 방어 · 치안 <small>좀비 떼 습격을 막는 방어 봇과 순찰 체계</small></li>
+        </ul>
+        <p class="why">도시가 커진 뒤의 이야기라 아직 손대지 않았습니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mc-block" id="numbers">
+    <div class="mc-h2"><span class="n">03</span><h2>확인된 숫자</h2><em>기록에 남은 실측값</em></div>
+    <div class="mc-facts">
+      <div class="mc-fact"><b>22 / 9</b><span>시험판에서 캔 블록 / 놓은 블록 (3×3 바닥 검증)</span></div>
+      <div class="mc-fact"><b>3,758</b><span>5봇 건축팀 블루프린트 블록 수</span></div>
+      <div class="mc-fact"><b>121 × 121</b><span>District 도시 기준 십자대로 크기</span></div>
+      <div class="mc-fact"><b>23.0초</b><span>Paper 1.21.4 서버 부팅</span></div>
+      <div class="mc-fact"><b>1.3GB</b><span>서버 RSS (봇 5마리 합 약 140MB)</span></div>
+      <div class="mc-fact"><b>10초</b><span>전력망 계산 주기 (grid-sim)</span></div>
+    </div>
+  </section>
+
+  <section class="mc-block" id="history">
+    <div class="mc-h2"><span class="n">04</span><h2>개발 히스토리</h2><em>커밋 기록 그대로</em></div>
+
+    <ol class="mc-days">
+      <li class="mc-day">
+        <h3>12월 15일 <span>빈 평지에서 첫 삽</span></h3>
+        <div class="mc-ev"><time>11:49</time><div class="body"><b>규칙 기반 봇 2마리, 1단계 시험판</b><span class="src">repo</span><small>Paper 1.21.4 + Geyser·Floodgate·ViaVersion. DiggerBot이 캐고 BuilderBot이 까는 것까지, 모델 호출 0회로 확인. r01~r04 판별 로그와 증거 이미지 포함.</small></div></div>
+        <div class="mc-ev"><time>15:10</time><div class="body"><b>맥북에서 같은 판 재현 성공</b><span class="src">repo</span><small>흙 22개 캐기 / 3×3 바닥 9칸 놓기. macOS에서 스레드 수가 비는 문제, 월드 리셋 뒤 스냅샷 범위, 렌더 순서 버그 3건 수정.</small></div></div>
+        <div class="mc-ev"><time>16:23</time><div class="body"><b>LLM 두뇌 — 자율 스킬 5종</b><span class="src">repo</span><small>채집 · 오두막/변전소 골조 · 길 · 상대와 채팅 · 대기. 출력은 JSON Schema와 런타임 검증을 모두 통과해야 함. 서버 명령·RCON은 쓰지 않음.</small></div></div>
+        <div class="mc-ev"><time>17:54</time><div class="body"><b>판단 사이에도 봇이 멈추지 않게</b><span class="src">repo</span><small>쿨다운·호출 상한 대기 중에도 홈 주변 순찰, 바닥 드롭 회수, 흙 보충. 이어서 잘못된 판단 스키마를 거부하는 수정이 붙음.</small></div></div>
+        <div class="mc-ev"><time>21:38</time><div class="body"><b>5봇 건축팀 + 실시간 관전 뷰어</b><span class="src">repo</span><small>ArchitectBot이 3,758블록 블루프린트를 발행하고 Miner 2 · Builder 2가 서쪽/동쪽을 나눠 조립. CameraBot이 localhost:3007 3D 화면에 접속.</small></div></div>
+        <div class="mc-ev"><time>21:45</time><div class="body"><b>블로그 크롱 아바타 → 테라리움 선택 팝업</b><span class="src blog">blog</span><small>#1 AI 테라리움과 #2 마인크래프트 테라리움을 고르는 문이 생김.</small></div></div>
+      </li>
+
+      <li class="mc-day today">
+        <h3>12월 16일 <span>도시가 되다</span></h3>
+        <div class="mc-ev"><time>07:16</time><div class="body"><b>중앙제어센터 확장 · 마감 안전장치</b><span class="src">repo</span><small>공정이 끝나도 다음 프로젝트로 넘어가고, 놓지 못한 블록은 강제 마감 후 건너뛰기.</small></div></div>
+        <div class="mc-ev"><time>07:23</time><div class="body"><b>무한 인프라 확장 루프</b><span class="src">repo</span><small>발전소 · 변전소 · 도로 · 제어센터 이후 태양광 단지, 철도 정비창, 수처리, 물류 창고, 연구동, 에너지 허브를 새 구역에 반복.</small></div></div>
+        <div class="mc-ev"><time>07:25</time><div class="body"><b>못 놓는 블록은 건너뛰고 시스템은 계속</b><span class="src">repo</span><small>반복 실패 블록은 좌표와 원인을 남기고 다음 블록으로. 공정이 한 블록에 멈춰 서지 않게.</small></div></div>
+        <div class="mc-ev"><time>13:28</time><div class="body"><b>뷰어가 공사 현장을 계속 따라가게</b><span class="src">repo</span><small>이어서 게임 같은 3인칭 카메라와, 시설 번호가 붙은 2D 배치도 렌더러 추가.</small></div></div>
+        <div class="mc-ev"><time>13:58</time><div class="body"><b>실제 월드 청크로 탑다운 지도</b><span class="src">repo</span><small>렌더가 아니라 봇이 읽은 블록 데이터를 그대로 그림. 같은 시각 블로그 #2 페이지가 이 지도를 싣도록 바뀜(현재 34호기 물류 창고 공사).</small></div></div>
+        <div class="mc-ev"><time>19:23</time><div class="body"><b>District 도시 + 실시간 전력망</b><span class="src">repo</span><small>121×121 십자대로, 유틸리티·주거·상업·행정 4개 구역과 구역별 변전소. bots/grid-sim.js가 태양광·기저발전·ESS·선로 부하를 10초마다 계산해 grid-state.json에 남기고, 완공된 설비만 실제 램프로 점등. 마지막 계통 공정 뒤에는 5봇이 O&amp;M 순찰로 전환.</small></div></div>
+      </li>
+    </ol>
+  </section>
+
+  <footer class="mc-foot">
+    <p>이 페이지의 상태·화면은 맥북에서 <code>assets/minecraft/status.json</code>과 <code>latest.png</code>를 밀어 넣으면 자동으로 바뀝니다. 열려 있는 동안 60초마다 다시 확인합니다.</p>
+    <p>기록은 비공개 저장소 <a href="https://github.com/wheee88/minecraft-ai-terrarium" target="_blank" rel="noopener">wheee88/minecraft-ai-terrarium</a>의 커밋을 그대로 옮겼습니다. 실명·직장·지명은 적지 않습니다.</p>
+    <p><a href="{{ '/' | relative_url }}">퇴근 후 딴생각</a> · <a href="{{ '/2026/12/11/ai-terrarium/' | relative_url }}">#1 AI 테라리움</a></p>
+  </footer>
+
+</div>
+
+<script>
+  window.MC_STATUS_URL = "{{ '/assets/minecraft/status.json' | relative_url }}";
+  window.MC_IMG_URL = "{{ '/assets/minecraft/latest.png' | relative_url }}";
+</script>
+<script src="{{ '/assets/minecraft/hub.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
+</body>
+</html>
