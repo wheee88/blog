@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:48:23.871Z",
+  "generatedAt": "2026-12-16T14:58:59.809Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1260,8 +1260,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T14:48:16.318Z",
-    "timeOfDay": 10648,
+    "updatedAt": "2026-12-16T14:58:56.425Z",
+    "timeOfDay": 23468,
     "phase": 1,
     "completedPhases": [
       0,
@@ -1269,10 +1269,10 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 416,
-      "solarFactor": 0.578,
+      "solarKw": 0,
+      "solarFactor": 0,
       "essKw": 0,
-      "totalAvailableKw": 1466
+      "totalAvailableKw": 1050
     },
     "ess": {
       "socKwh": 1600,
@@ -1280,8 +1280,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 209,
-      "suppliedKw": 209
+      "demandKw": 174,
+      "suppliedKw": 174
     },
     "districts": [
       {
@@ -1299,9 +1299,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 209,
-        "suppliedKw": 209,
-        "loadPercent": 13.9,
+        "demandKw": 174,
+        "suppliedKw": 174,
+        "loadPercent": 11.6,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1394,8 +1394,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 209,
-        "loadPercent": 13.9,
+        "flowKw": 174,
+        "loadPercent": 11.6,
         "status": "ENERGIZED"
       },
       {
@@ -1490,8 +1490,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 74,
-        "loadPercent": 54.8,
+        "flowKw": 61,
+        "loadPercent": 45.2,
         "status": "ENERGIZED"
       },
       {
@@ -1514,8 +1514,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 16,
-        "loadPercent": 13.3,
+        "flowKw": 14,
+        "loadPercent": 11.7,
         "status": "ENERGIZED"
       },
       {
@@ -1538,8 +1538,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 29,
-        "loadPercent": 24.2,
+        "flowKw": 24,
+        "loadPercent": 20,
         "status": "ENERGIZED"
       },
       {
@@ -1562,8 +1562,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 90,
-        "loadPercent": 54.5,
+        "flowKw": 75,
+        "loadPercent": 45.5,
         "status": "ENERGIZED"
       },
       {
@@ -1818,9 +1818,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 91,
+      "deliveries": 197,
       "resets": 0,
-      "updatedAt": "2026-12-16T14:48:22.080Z"
+      "updatedAt": "2026-12-16T14:58:58.889Z"
     },
     {
       "role": "MinerBot2",
@@ -1833,9 +1833,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 91,
+      "deliveries": 197,
       "resets": 0,
-      "updatedAt": "2026-12-16T14:48:21.405Z"
+      "updatedAt": "2026-12-16T14:58:58.232Z"
     }
   ]
 }
