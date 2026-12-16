@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:23:47.910Z",
+  "generatedAt": "2026-12-16T16:34:23.926Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1195,8 +1195,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T16:23:46.476Z",
-    "timeOfDay": 5270,
+    "updatedAt": "2026-12-16T16:34:16.561Z",
+    "timeOfDay": 17870,
     "phase": 2,
     "completedPhases": [
       0,
@@ -1205,10 +1205,10 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 647,
-      "solarFactor": 0.899,
+      "solarKw": 0,
+      "solarFactor": 0,
       "essKw": 0,
-      "totalAvailableKw": 1697
+      "totalAvailableKw": 1050
     },
     "ess": {
       "socKwh": 1600,
@@ -1216,8 +1216,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 851,
-      "suppliedKw": 209
+      "demandKw": 638,
+      "suppliedKw": 174
     },
     "districts": [
       {
@@ -1235,9 +1235,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 209,
-        "suppliedKw": 209,
-        "loadPercent": 13.9,
+        "demandKw": 174,
+        "suppliedKw": 174,
+        "loadPercent": 11.6,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1301,9 +1301,9 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 642,
+        "demandKw": 464,
         "suppliedKw": 0,
-        "loadPercent": 80.3,
+        "loadPercent": 58,
         "status": "BLACKOUT",
         "reason": "보호계전기 TRIP",
         "trip": {
@@ -1333,8 +1333,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 209,
-        "loadPercent": 13.9,
+        "flowKw": 174,
+        "loadPercent": 11.6,
         "status": "ENERGIZED"
       },
       {
@@ -1382,7 +1382,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 80.3,
+        "loadPercent": 58,
         "status": "BLACKOUT"
       },
       {
@@ -1429,8 +1429,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 74,
-        "loadPercent": 54.8,
+        "flowKw": 61,
+        "loadPercent": 45.2,
         "status": "ENERGIZED"
       },
       {
@@ -1453,8 +1453,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 16,
-        "loadPercent": 13.3,
+        "flowKw": 14,
+        "loadPercent": 11.7,
         "status": "ENERGIZED"
       },
       {
@@ -1477,8 +1477,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 29,
-        "loadPercent": 24.2,
+        "flowKw": 24,
+        "loadPercent": 20,
         "status": "ENERGIZED"
       },
       {
@@ -1501,8 +1501,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 90,
-        "loadPercent": 54.5,
+        "flowKw": 75,
+        "loadPercent": 45.5,
         "status": "ENERGIZED"
       },
       {
@@ -1526,7 +1526,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 71.9,
+        "loadPercent": 51.9,
         "status": "BLACKOUT"
       },
       {
@@ -1550,7 +1550,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 71.9,
+        "loadPercent": 51.9,
         "status": "BLACKOUT"
       },
       {
@@ -1574,7 +1574,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 67.5,
+        "loadPercent": 49.2,
         "status": "BLACKOUT"
       },
       {
@@ -1719,37 +1719,37 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:23:44.729Z"
+      "updatedAt": "2026-12-16T16:34:14.862Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "residential_rowhouse",
+      "task": "residential_homes",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 2,
       "completed": false,
-      "completedBlocks": 220,
-      "assignedBlocks": 843,
-      "totalPlaced": 1690,
+      "completedBlocks": 140,
+      "assignedBlocks": 801,
+      "totalPlaced": 2449,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:23:42.385Z"
+      "updatedAt": "2026-12-16T16:34:11.004Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "residential_rowhouse",
+      "task": "residential_homes",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 2,
       "completed": false,
-      "completedBlocks": 260,
-      "assignedBlocks": 770,
-      "totalPlaced": 1622,
+      "completedBlocks": 100,
+      "assignedBlocks": 852,
+      "totalPlaced": 2230,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:23:46.072Z"
+      "updatedAt": "2026-12-16T16:33:37.578Z"
     },
     {
       "role": "MinerBot1",
@@ -1777,9 +1777,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 87,
-      "resets": 2,
-      "updatedAt": "2026-12-16T16:23:06.145Z"
+      "deliveries": 122,
+      "resets": 3,
+      "updatedAt": "2026-12-16T16:34:12.683Z"
     }
   ]
 }
