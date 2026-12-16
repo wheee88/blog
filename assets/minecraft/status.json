@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:52:00.624Z",
+  "generatedAt": "2026-12-16T16:02:36.480Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1260,8 +1260,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T15:51:56.254Z",
-    "timeOfDay": 15050,
+    "updatedAt": "2026-12-16T16:02:36.316Z",
+    "timeOfDay": 3850,
     "phase": 1,
     "completedPhases": [
       0,
@@ -1269,10 +1269,10 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
+      "solarKw": 489,
+      "solarFactor": 0.679,
       "essKw": 0,
-      "totalAvailableKw": 1050
+      "totalAvailableKw": 1539
     },
     "ess": {
       "socKwh": 1600,
@@ -1280,8 +1280,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 174,
-      "suppliedKw": 174
+      "demandKw": 209,
+      "suppliedKw": 209
     },
     "districts": [
       {
@@ -1299,9 +1299,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 174,
-        "loadPercent": 11.6,
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1394,8 +1394,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 174,
-        "loadPercent": 11.6,
+        "flowKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED"
       },
       {
@@ -1490,8 +1490,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 61,
-        "loadPercent": 45.2,
+        "flowKw": 74,
+        "loadPercent": 54.8,
         "status": "ENERGIZED"
       },
       {
@@ -1514,8 +1514,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 16,
+        "loadPercent": 13.3,
         "status": "ENERGIZED"
       },
       {
@@ -1538,8 +1538,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 24,
-        "loadPercent": 20,
+        "flowKw": 29,
+        "loadPercent": 24.2,
         "status": "ENERGIZED"
       },
       {
@@ -1562,8 +1562,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 75,
-        "loadPercent": 45.5,
+        "flowKw": 90,
+        "loadPercent": 54.5,
         "status": "ENERGIZED"
       },
       {
@@ -1775,37 +1775,37 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T15:51:46.608Z"
+      "updatedAt": "2026-12-16T16:02:31.766Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "market_cafe",
+      "task": "commercial_plaza",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 1,
       "completed": false,
-      "completedBlocks": 240,
-      "assignedBlocks": 1027,
-      "totalPlaced": 1006,
+      "completedBlocks": 160,
+      "assignedBlocks": 340,
+      "totalPlaced": 1951,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T15:51:58.383Z"
+      "updatedAt": "2026-12-16T16:02:27.613Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "market_cafe",
+      "task": "commercial_plaza",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 1,
       "completed": false,
-      "completedBlocks": 180,
-      "assignedBlocks": 1023,
-      "totalPlaced": 1203,
+      "completedBlocks": 280,
+      "assignedBlocks": 309,
+      "totalPlaced": 2322,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T15:51:53.356Z"
+      "updatedAt": "2026-12-16T16:02:24.848Z"
     },
     {
       "role": "MinerBot1",
@@ -1833,9 +1833,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 5,
+      "deliveries": 34,
       "resets": 1,
-      "updatedAt": "2026-12-16T15:51:52.950Z"
+      "updatedAt": "2026-12-16T16:02:23.368Z"
     }
   ]
 }
