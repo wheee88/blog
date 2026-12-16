@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T14:37:48.272Z",
+  "generatedAt": "2026-12-16T14:48:23.871Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
-    "revision": 55,
+    "revision": 57,
     "phase": 1,
     "operationMode": "construction",
     "origin": {
@@ -12,7 +12,8 @@
       "z": 1
     },
     "completedPhases": [
-      0
+      0,
+      4
     ],
     "totalBlocks": 6355,
     "projects": [
@@ -1259,18 +1260,19 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T14:37:40.748Z",
-    "timeOfDay": 21952,
+    "updatedAt": "2026-12-16T14:48:16.318Z",
+    "timeOfDay": 10648,
     "phase": 1,
     "completedPhases": [
-      0
+      0,
+      4
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
+      "solarKw": 416,
+      "solarFactor": 0.578,
       "essKw": 0,
-      "totalAvailableKw": 1050
+      "totalAvailableKw": 1466
     },
     "ess": {
       "socKwh": 1600,
@@ -1278,8 +1280,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 174,
-      "suppliedKw": 0
+      "demandKw": 209,
+      "suppliedKw": 209
     },
     "districts": [
       {
@@ -1297,11 +1299,11 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 0,
-        "loadPercent": 11.6,
-        "status": "UNCONNECTED",
-        "reason": "District 배전선 미완공",
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
+        "status": "ENERGIZED",
+        "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
       },
       {
@@ -1322,8 +1324,8 @@
         "demandKw": 0,
         "suppliedKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED",
-        "reason": "District 배전선 미완공",
+        "status": "ENERGIZED",
+        "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
       },
       {
@@ -1344,8 +1346,8 @@
         "demandKw": 0,
         "suppliedKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED",
-        "reason": "District 배전선 미완공",
+        "status": "ENERGIZED",
+        "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
       },
       {
@@ -1366,8 +1368,8 @@
         "demandKw": 0,
         "suppliedKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED",
-        "reason": "District 배전선 미완공",
+        "status": "ENERGIZED",
+        "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
       }
     ],
@@ -1391,10 +1393,10 @@
             "z": 51
           }
         ],
-        "connected": false,
-        "flowKw": 0,
-        "loadPercent": 11.6,
-        "status": "UNCONNECTED"
+        "connected": true,
+        "flowKw": 209,
+        "loadPercent": 13.9,
+        "status": "ENERGIZED"
       },
       {
         "id": "transmission_residential",
@@ -1415,10 +1417,10 @@
             "z": 51
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "transmission_commercial",
@@ -1439,10 +1441,10 @@
             "z": 71
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "transmission_administrative",
@@ -1463,10 +1465,10 @@
             "z": 71
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_city_main_plant",
@@ -1487,10 +1489,10 @@
             "z": 16
           }
         ],
-        "connected": false,
-        "flowKw": 0,
-        "loadPercent": 45.2,
-        "status": "UNCONNECTED"
+        "connected": true,
+        "flowKw": 74,
+        "loadPercent": 54.8,
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_city_solar_farm",
@@ -1511,10 +1513,10 @@
             "z": 18
           }
         ],
-        "connected": false,
-        "flowKw": 0,
-        "loadPercent": 11.7,
-        "status": "UNCONNECTED"
+        "connected": true,
+        "flowKw": 16,
+        "loadPercent": 13.3,
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_city_ess",
@@ -1535,10 +1537,10 @@
             "z": 42
           }
         ],
-        "connected": false,
-        "flowKw": 0,
-        "loadPercent": 20,
-        "status": "UNCONNECTED"
+        "connected": true,
+        "flowKw": 29,
+        "loadPercent": 24.2,
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_city_water_reserve",
@@ -1559,10 +1561,10 @@
             "z": 43
           }
         ],
-        "connected": false,
-        "flowKw": 0,
-        "loadPercent": 45.5,
-        "status": "UNCONNECTED"
+        "connected": true,
+        "flowKw": 90,
+        "loadPercent": 54.5,
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_commercial_complex",
@@ -1583,10 +1585,10 @@
             "z": 83
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_market_cafe",
@@ -1607,10 +1609,10 @@
             "z": 83
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_commercial_plaza",
@@ -1631,10 +1633,10 @@
             "z": 109
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_residential_apartment",
@@ -1655,10 +1657,10 @@
             "z": 15
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_residential_rowhouse",
@@ -1679,10 +1681,10 @@
             "z": 15
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_residential_homes",
@@ -1703,10 +1705,10 @@
             "z": 41
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_city_hall",
@@ -1727,10 +1729,10 @@
             "z": 83
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       },
       {
         "id": "distribution_civic_park",
@@ -1751,10 +1753,10 @@
             "z": 109
           }
         ],
-        "connected": false,
+        "connected": true,
         "flowKw": 0,
         "loadPercent": 0,
-        "status": "UNCONNECTED"
+        "status": "ENERGIZED"
       }
     ],
     "trips": {}
@@ -1773,7 +1775,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T14:34:06.069Z"
+      "updatedAt": "2026-12-16T14:40:44.481Z"
     },
     {
       "role": "BuilderBot1",
@@ -1785,10 +1787,10 @@
       "completed": false,
       "completedBlocks": 1040,
       "assignedBlocks": 1838,
-      "totalPlaced": 51,
+      "totalPlaced": 1,
       "deliveries": null,
-      "resets": 3,
-      "updatedAt": "2026-12-16T14:33:52.884Z"
+      "resets": 0,
+      "updatedAt": "2026-12-16T14:40:40.415Z"
     },
     {
       "role": "BuilderBot2",
@@ -1800,10 +1802,10 @@
       "completed": false,
       "completedBlocks": 760,
       "assignedBlocks": 1830,
-      "totalPlaced": 48,
+      "totalPlaced": 0,
       "deliveries": null,
-      "resets": 7,
-      "updatedAt": "2026-12-16T14:27:59.754Z"
+      "resets": 0,
+      "updatedAt": "2026-12-16T14:40:25.544Z"
     },
     {
       "role": "MinerBot1",
@@ -1816,9 +1818,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 1024,
+      "deliveries": 91,
       "resets": 0,
-      "updatedAt": "2026-12-16T14:37:45.859Z"
+      "updatedAt": "2026-12-16T14:48:22.080Z"
     },
     {
       "role": "MinerBot2",
@@ -1831,9 +1833,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 1024,
+      "deliveries": 91,
       "resets": 0,
-      "updatedAt": "2026-12-16T14:37:45.859Z"
+      "updatedAt": "2026-12-16T14:48:21.405Z"
     }
   ]
 }
