@@ -1,443 +1,243 @@
 {
-  "generatedAt": "2026-12-16T12:30:40.757Z",
+  "generatedAt": "2026-12-16T12:41:15.918Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
-    "revision": 54,
-    "phase": 0,
+    "revision": 55,
+    "phase": 1,
     "operationMode": "construction",
     "origin": {
       "x": 161,
       "y": -60,
       "z": 1
     },
-    "completedPhases": [],
-    "totalBlocks": 8844,
+    "completedPhases": [
+      0
+    ],
+    "totalBlocks": 6355,
     "projects": [
       {
-        "id": "city_roads",
-        "title": "중앙 십자대로·보행로",
-        "blocks": 3161,
-        "bounds": {
-          "minX": 161,
-          "maxX": 281,
-          "minZ": 1,
-          "maxZ": 121
-        },
-        "district": "city",
-        "phase": 0,
-        "purpose": "transport",
-        "loadKw": 35,
-        "switches": [
-          {
-            "x": 167,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 167,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 7
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 7
-          },
-          {
-            "x": 179,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 179,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 19
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 19
-          },
-          {
-            "x": 191,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 191,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 31
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 31
-          },
-          {
-            "x": 203,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 203,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 43
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 43
-          },
-          {
-            "x": 215,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 215,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 55
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 55
-          },
-          {
-            "x": 227,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 227,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 67
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 67
-          },
-          {
-            "x": 239,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 239,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 79
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 79
-          },
-          {
-            "x": 251,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 251,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 91
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 91
-          },
-          {
-            "x": 263,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 263,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 103
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 103
-          },
-          {
-            "x": 275,
-            "y": -57,
-            "z": 56
-          },
-          {
-            "x": 275,
-            "y": -57,
-            "z": 66
-          },
-          {
-            "x": 216,
-            "y": -57,
-            "z": 115
-          },
-          {
-            "x": 226,
-            "y": -57,
-            "z": 115
-          }
-        ]
-      },
-      {
-        "id": "district_substations",
-        "title": "4개 District 배전·변전 서브허브",
-        "blocks": 240,
-        "bounds": {
-          "minX": 208,
-          "maxX": 234,
-          "minZ": 48,
-          "maxZ": 74
-        },
-        "district": "city",
-        "phase": 0,
-        "purpose": "substation",
-        "loadKw": 40,
-        "switches": [
-          {
-            "x": 209,
-            "y": -59,
-            "z": 51
-          },
-          {
-            "x": 211,
-            "y": -59,
-            "z": 51
-          },
-          {
-            "x": 213,
-            "y": -59,
-            "z": 51
-          },
-          {
-            "x": 229,
-            "y": -59,
-            "z": 51
-          },
-          {
-            "x": 231,
-            "y": -59,
-            "z": 51
-          },
-          {
-            "x": 233,
-            "y": -59,
-            "z": 51
-          },
-          {
-            "x": 209,
-            "y": -59,
-            "z": 71
-          },
-          {
-            "x": 211,
-            "y": -59,
-            "z": 71
-          },
-          {
-            "x": 213,
-            "y": -59,
-            "z": 71
-          },
-          {
-            "x": 229,
-            "y": -59,
-            "z": 71
-          },
-          {
-            "x": 231,
-            "y": -59,
-            "z": 71
-          },
-          {
-            "x": 233,
-            "y": -59,
-            "z": 71
-          }
-        ]
-      },
-      {
-        "id": "city_main_plant",
-        "title": "대형 열병합 발전소",
-        "blocks": 3168,
+        "id": "commercial_complex",
+        "title": "4층 복합상가",
+        "blocks": 3662,
         "bounds": {
           "minX": 165,
-          "maxX": 189,
-          "minZ": 4,
-          "maxZ": 26
+          "maxX": 188,
+          "minZ": 72,
+          "maxZ": 93
         },
-        "district": "utility",
-        "phase": 0,
-        "purpose": "generation",
-        "loadKw": 90,
+        "district": "commercial",
+        "phase": 1,
+        "purpose": "mixed-commercial",
+        "loadKw": 330,
         "switches": [
           {
             "x": 168,
             "y": -57,
-            "z": 6
+            "z": 74,
+            "offBlock": "orange_concrete"
           },
           {
-            "x": 186,
+            "x": 185,
             "y": -57,
-            "z": 6
+            "z": 74,
+            "offBlock": "orange_concrete"
           },
           {
             "x": 168,
             "y": -53,
-            "z": 6
+            "z": 74,
+            "offBlock": "orange_concrete"
           },
           {
-            "x": 186,
+            "x": 185,
             "y": -53,
-            "z": 6
+            "z": 74,
+            "offBlock": "orange_concrete"
           },
           {
             "x": 168,
             "y": -49,
-            "z": 6
+            "z": 74,
+            "offBlock": "orange_concrete"
           },
           {
-            "x": 186,
+            "x": 185,
             "y": -49,
-            "z": 6
+            "z": 74,
+            "offBlock": "orange_concrete"
+          },
+          {
+            "x": 168,
+            "y": -45,
+            "z": 74,
+            "offBlock": "orange_concrete"
+          },
+          {
+            "x": 185,
+            "y": -45,
+            "z": 74,
+            "offBlock": "orange_concrete"
           }
         ]
       },
       {
-        "id": "city_solar_farm",
-        "title": "태양광 발전단지",
-        "blocks": 261,
+        "id": "market_cafe",
+        "title": "3층 시장·카페동",
+        "blocks": 2044,
         "bounds": {
           "minX": 193,
-          "maxX": 211,
-          "minZ": 6,
-          "maxZ": 30
-        },
-        "district": "utility",
-        "phase": 0,
-        "purpose": "generation",
-        "loadKw": 20,
-        "switches": [
-          {
-            "x": 203,
-            "y": -58,
-            "z": 30
-          }
-        ]
-      },
-      {
-        "id": "city_ess",
-        "title": "도시 ESS",
-        "blocks": 1500,
-        "bounds": {
-          "minX": 165,
-          "maxX": 185,
-          "minZ": 33,
-          "maxZ": 49
-        },
-        "district": "utility",
-        "phase": 0,
-        "purpose": "storage",
-        "loadKw": 35,
-        "switches": [
-          {
-            "x": 168,
-            "y": -57,
-            "z": 35
-          },
-          {
-            "x": 182,
-            "y": -57,
-            "z": 35
-          },
-          {
-            "x": 168,
-            "y": -53,
-            "z": 35
-          },
-          {
-            "x": 182,
-            "y": -53,
-            "z": 35
-          }
-        ]
-      },
-      {
-        "id": "city_water_reserve",
-        "title": "정수·수도 예비부지",
-        "blocks": 514,
-        "bounds": {
-          "minX": 191,
           "maxX": 210,
-          "minZ": 35,
-          "maxZ": 50
+          "minZ": 72,
+          "maxZ": 90
         },
-        "district": "utility",
-        "phase": 0,
-        "purpose": "water-ready",
-        "loadKw": 110,
+        "district": "commercial",
+        "phase": 1,
+        "purpose": "market-cafe",
+        "loadKw": 190,
         "switches": [
           {
             "x": 196,
-            "y": -58,
-            "z": 39
+            "y": -57,
+            "z": 74,
+            "offBlock": "bricks"
           },
           {
-            "x": 205,
-            "y": -58,
-            "z": 39
+            "x": 207,
+            "y": -57,
+            "z": 74,
+            "offBlock": "bricks"
+          },
+          {
+            "x": 196,
+            "y": -53,
+            "z": 74,
+            "offBlock": "bricks"
+          },
+          {
+            "x": 207,
+            "y": -53,
+            "z": 74,
+            "offBlock": "bricks"
+          },
+          {
+            "x": 196,
+            "y": -49,
+            "z": 74,
+            "offBlock": "bricks"
+          },
+          {
+            "x": 207,
+            "y": -49,
+            "z": 74,
+            "offBlock": "bricks"
+          }
+        ]
+      },
+      {
+        "id": "commercial_plaza",
+        "title": "중앙광장·야시장",
+        "blocks": 649,
+        "bounds": {
+          "minX": 179,
+          "maxX": 209,
+          "minZ": 99,
+          "maxZ": 117
+        },
+        "district": "commercial",
+        "phase": 1,
+        "purpose": "public-space",
+        "loadKw": 75,
+        "switches": [
+          {
+            "x": 182,
+            "y": -57,
+            "z": 102,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 182,
+            "y": -57,
+            "z": 108,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 182,
+            "y": -57,
+            "z": 114,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 188,
+            "y": -57,
+            "z": 102,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 188,
+            "y": -57,
+            "z": 108,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 188,
+            "y": -57,
+            "z": 114,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 194,
+            "y": -57,
+            "z": 102,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 194,
+            "y": -57,
+            "z": 108,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 194,
+            "y": -57,
+            "z": 114,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 200,
+            "y": -57,
+            "z": 102,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 200,
+            "y": -57,
+            "z": 108,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 200,
+            "y": -57,
+            "z": 114,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 206,
+            "y": -57,
+            "z": 102,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 206,
+            "y": -57,
+            "z": 108,
+            "offBlock": "oak_fence"
+          },
+          {
+            "x": 206,
+            "y": -57,
+            "z": 114,
+            "offBlock": "oak_fence"
           }
         ]
       }
@@ -1459,26 +1259,26 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T12:30:37.151Z",
-    "timeOfDay": 14114,
-    "phase": 0,
+    "updatedAt": "2026-12-16T12:41:08.161Z",
+    "timeOfDay": 2742,
+    "phase": 1,
     "completedPhases": [
       0
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
+      "solarKw": 317,
+      "solarFactor": 0.44,
       "essKw": -600,
-      "totalAvailableKw": 1050
+      "totalAvailableKw": 1367
     },
     "ess": {
-      "socKwh": 805.1,
+      "socKwh": 913.9,
       "capacityKwh": 1600,
       "mode": "CHARGE"
     },
     "totals": {
-      "demandKw": 174,
+      "demandKw": 209,
       "suppliedKw": 0
     },
     "districts": [
@@ -1497,9 +1297,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
+        "demandKw": 209,
         "suppliedKw": 0,
-        "loadPercent": 11.6,
+        "loadPercent": 13.9,
         "status": "UNCONNECTED",
         "reason": "District 배전선 미완공",
         "trip": null
@@ -1593,7 +1393,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 11.6,
+        "loadPercent": 13.9,
         "status": "UNCONNECTED"
       },
       {
@@ -1689,7 +1489,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 45.2,
+        "loadPercent": 54.8,
         "status": "UNCONNECTED"
       },
       {
@@ -1713,7 +1513,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 11.7,
+        "loadPercent": 13.3,
         "status": "UNCONNECTED"
       },
       {
@@ -1737,7 +1537,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 20,
+        "loadPercent": 24.2,
         "status": "UNCONNECTED"
       },
       {
@@ -1761,7 +1561,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 45.5,
+        "loadPercent": 54.5,
         "status": "UNCONNECTED"
       },
       {
@@ -1966,44 +1766,44 @@
       "reason": null,
       "district": null,
       "operationMode": "construction",
-      "generation": 0,
-      "completed": true,
+      "generation": 1,
+      "completed": false,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T12:30:12.799Z"
+      "updatedAt": "2026-12-16T12:38:03.137Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "all",
+      "task": "commercial_complex",
       "reason": null,
       "district": null,
       "operationMode": "construction",
-      "generation": 0,
-      "completed": true,
-      "completedBlocks": null,
-      "assignedBlocks": null,
-      "totalPlaced": 4097,
+      "generation": 1,
+      "completed": false,
+      "completedBlocks": 980,
+      "assignedBlocks": 1838,
+      "totalPlaced": 1,
       "deliveries": null,
-      "resets": 7,
-      "updatedAt": "2026-12-16T12:30:07.700Z"
+      "resets": 0,
+      "updatedAt": "2026-12-16T12:37:51.497Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "all",
+      "task": "commercial_complex",
       "reason": null,
       "district": null,
       "operationMode": "construction",
-      "generation": 0,
-      "completed": true,
-      "completedBlocks": null,
-      "assignedBlocks": null,
-      "totalPlaced": 4098,
+      "generation": 1,
+      "completed": false,
+      "completedBlocks": 320,
+      "assignedBlocks": 1830,
+      "totalPlaced": 1,
       "deliveries": null,
-      "resets": 1,
-      "updatedAt": "2026-12-16T12:10:21.699Z"
+      "resets": 0,
+      "updatedAt": "2026-12-16T12:38:01.424Z"
     },
     {
       "role": "MinerBot1",
@@ -2011,14 +1811,14 @@
       "reason": null,
       "district": null,
       "operationMode": "construction",
-      "generation": 0,
-      "completed": true,
+      "generation": 1,
+      "completed": false,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 1207,
-      "resets": 1,
-      "updatedAt": "2026-12-16T12:30:08.464Z"
+      "deliveries": 1,
+      "resets": 0,
+      "updatedAt": "2026-12-16T12:37:48.840Z"
     },
     {
       "role": "MinerBot2",
@@ -2026,14 +1826,14 @@
       "reason": null,
       "district": null,
       "operationMode": "construction",
-      "generation": 0,
-      "completed": true,
+      "generation": 1,
+      "completed": false,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 1062,
-      "resets": 4,
-      "updatedAt": "2026-12-16T12:30:08.137Z"
+      "deliveries": 22,
+      "resets": 0,
+      "updatedAt": "2026-12-16T12:41:13.781Z"
     }
   ]
 }
