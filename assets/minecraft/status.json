@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T17:16:48.930Z",
+  "generatedAt": "2026-12-16T17:27:25.551Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
-    "revision": 59,
-    "phase": 3,
-    "operationMode": "construction",
+    "revision": 61,
+    "phase": 4,
+    "operationMode": "O&M",
     "origin": {
       "x": 161,
       "y": -60,
@@ -15,125 +15,319 @@
       0,
       1,
       2,
+      3,
       4
     ],
-    "totalBlocks": 5987,
+    "totalBlocks": 568,
     "projects": [
       {
-        "id": "city_hall",
-        "title": "4층 시청·중앙관제실",
-        "blocks": 5087,
+        "id": "district_power_grid",
+        "title": "발전소·송전선·District 배전망",
+        "blocks": 568,
         "bounds": {
-          "minX": 235,
-          "maxX": 266,
-          "minZ": 73,
-          "maxZ": 96
+          "minX": 175,
+          "maxX": 267,
+          "minZ": 15,
+          "maxZ": 109
         },
-        "district": "administrative",
-        "phase": 3,
-        "purpose": "civic-control",
-        "loadKw": 285,
+        "district": "city",
+        "phase": 4,
+        "purpose": "power-grid",
+        "loadKw": 15,
         "switches": [
           {
-            "x": 238,
-            "y": -57,
-            "z": 75,
-            "offBlock": "quartz_block"
-          },
-          {
-            "x": 263,
-            "y": -57,
-            "z": 75,
-            "offBlock": "quartz_block"
-          },
-          {
-            "x": 238,
-            "y": -53,
-            "z": 75,
-            "offBlock": "quartz_block"
-          },
-          {
-            "x": 263,
-            "y": -53,
-            "z": 75,
-            "offBlock": "quartz_block"
-          },
-          {
-            "x": 238,
-            "y": -49,
-            "z": 75,
-            "offBlock": "quartz_block"
-          },
-          {
-            "x": 263,
-            "y": -49,
-            "z": 75,
-            "offBlock": "quartz_block"
-          },
-          {
-            "x": 238,
-            "y": -45,
-            "z": 75,
-            "offBlock": "quartz_block"
-          },
-          {
-            "x": 263,
-            "y": -45,
-            "z": 75,
-            "offBlock": "quartz_block"
-          }
-        ]
-      },
-      {
-        "id": "civic_park",
-        "title": "시민공원",
-        "blocks": 900,
-        "bounds": {
-          "minX": 232,
-          "maxX": 276,
-          "minZ": 102,
-          "maxZ": 117
-        },
-        "district": "administrative",
-        "phase": 3,
-        "purpose": "park",
-        "loadKw": 45,
-        "switches": [
-          {
-            "x": 237,
+            "x": 189,
             "y": -59,
-            "z": 113,
-            "offBlock": "oak_fence"
+            "z": 29,
+            "offBlock": "yellow_concrete"
           },
           {
-            "x": 244,
+            "x": 199,
             "y": -59,
-            "z": 113,
-            "offBlock": "oak_fence"
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 209,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 189,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 199,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 209,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 219,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 229,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 189,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 199,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 209,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 189,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 199,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 209,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 219,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 229,
+            "y": -59,
+            "z": 29,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 177,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 187,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 197,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 207,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 203,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 175,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 185,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 195,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 205,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 200,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 210,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 176,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 186,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 196,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 206,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 200,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 210,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 192,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 202,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 231,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 241,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 231,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 241,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
           },
           {
             "x": 251,
             "y": -59,
-            "z": 113,
-            "offBlock": "oak_fence"
+            "z": 51,
+            "offBlock": "yellow_concrete"
           },
           {
-            "x": 258,
+            "x": 261,
             "y": -59,
-            "z": 113,
-            "offBlock": "oak_fence"
+            "z": 51,
+            "offBlock": "yellow_concrete"
           },
           {
-            "x": 265,
+            "x": 231,
             "y": -59,
-            "z": 113,
-            "offBlock": "oak_fence"
+            "z": 51,
+            "offBlock": "yellow_concrete"
           },
           {
-            "x": 272,
+            "x": 241,
             "y": -59,
-            "z": 113,
-            "offBlock": "oak_fence"
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 251,
+            "y": -59,
+            "z": 51,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 231,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 241,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 231,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 241,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
+          },
+          {
+            "x": 251,
+            "y": -59,
+            "z": 71,
+            "offBlock": "yellow_concrete"
           }
         ]
       }
@@ -1155,30 +1349,31 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T17:16:46.939Z",
-    "timeOfDay": 20870,
-    "phase": 3,
+    "updatedAt": "2026-12-16T17:27:17.074Z",
+    "timeOfDay": 9470,
+    "phase": 4,
     "completedPhases": [
       0,
       1,
       2,
+      3,
       4
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
-      "essKw": -217,
-      "totalAvailableKw": 1050
+      "solarKw": 575,
+      "solarFactor": 0.798,
+      "essKw": 0,
+      "totalAvailableKw": 1625
     },
     "ess": {
-      "socKwh": 1598.4,
+      "socKwh": 1600,
       "capacityKwh": 1600,
-      "mode": "CHARGE"
+      "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 833,
-      "suppliedKw": 607
+      "demandKw": 1526,
+      "suppliedKw": 884
     },
     "districts": [
       {
@@ -1196,9 +1391,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 174,
-        "loadPercent": 11.6,
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1218,9 +1413,9 @@
           "z": 71
         },
         "capacityKw": 700,
-        "demandKw": 0,
-        "suppliedKw": 0,
-        "loadPercent": 0,
+        "demandKw": 330,
+        "suppliedKw": 330,
+        "loadPercent": 47.1,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1240,9 +1435,9 @@
           "z": 51
         },
         "capacityKw": 650,
-        "demandKw": 433,
-        "suppliedKw": 433,
-        "loadPercent": 66.6,
+        "demandKw": 345,
+        "suppliedKw": 345,
+        "loadPercent": 53.1,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1262,9 +1457,9 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 226,
+        "demandKw": 642,
         "suppliedKw": 0,
-        "loadPercent": 28.3,
+        "loadPercent": 80.3,
         "status": "BLACKOUT",
         "reason": "보호계전기 TRIP",
         "trip": {
@@ -1294,8 +1489,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 174,
-        "loadPercent": 11.6,
+        "flowKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED"
       },
       {
@@ -1318,8 +1513,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 433,
-        "loadPercent": 66.6,
+        "flowKw": 345,
+        "loadPercent": 53.1,
         "status": "ENERGIZED"
       },
       {
@@ -1343,7 +1538,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 28.3,
+        "loadPercent": 80.3,
         "status": "BLACKOUT"
       },
       {
@@ -1366,8 +1561,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 0,
-        "loadPercent": 0,
+        "flowKw": 330,
+        "loadPercent": 47.1,
         "status": "ENERGIZED"
       },
       {
@@ -1390,8 +1585,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 61,
-        "loadPercent": 45.2,
+        "flowKw": 74,
+        "loadPercent": 54.8,
         "status": "ENERGIZED"
       },
       {
@@ -1414,8 +1609,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 16,
+        "loadPercent": 13.3,
         "status": "ENERGIZED"
       },
       {
@@ -1438,8 +1633,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 24,
-        "loadPercent": 20,
+        "flowKw": 29,
+        "loadPercent": 24.2,
         "status": "ENERGIZED"
       },
       {
@@ -1462,8 +1657,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 75,
-        "loadPercent": 45.5,
+        "flowKw": 90,
+        "loadPercent": 54.5,
         "status": "ENERGIZED"
       },
       {
@@ -1487,7 +1682,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 25.3,
+        "loadPercent": 71.9,
         "status": "BLACKOUT"
       },
       {
@@ -1511,7 +1706,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 25.3,
+        "loadPercent": 71.9,
         "status": "BLACKOUT"
       },
       {
@@ -1535,7 +1730,7 @@
         ],
         "connected": true,
         "flowKw": 0,
-        "loadPercent": 24.2,
+        "loadPercent": 67.5,
         "status": "BLACKOUT"
       },
       {
@@ -1558,8 +1753,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 216,
-        "loadPercent": 60,
+        "flowKw": 173,
+        "loadPercent": 48.1,
         "status": "ENERGIZED"
       },
       {
@@ -1582,8 +1777,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 131,
-        "loadPercent": 60.1,
+        "flowKw": 104,
+        "loadPercent": 47.7,
         "status": "ENERGIZED"
       },
       {
@@ -1606,8 +1801,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 86,
-        "loadPercent": 60.1,
+        "flowKw": 68,
+        "loadPercent": 47.6,
         "status": "ENERGIZED"
       },
       {
@@ -1630,8 +1825,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 0,
-        "loadPercent": 0,
+        "flowKw": 285,
+        "loadPercent": 66.6,
         "status": "ENERGIZED"
       },
       {
@@ -1654,8 +1849,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 0,
-        "loadPercent": 0,
+        "flowKw": 45,
+        "loadPercent": 37.5,
         "status": "ENERGIZED"
       }
     ],
@@ -1672,52 +1867,52 @@
       "task": "monitor_grid",
       "reason": null,
       "district": null,
-      "operationMode": "construction",
-      "generation": 3,
+      "operationMode": "O&M",
+      "generation": 4,
       "completed": false,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T17:16:41.817Z"
+      "updatedAt": "2026-12-16T17:26:49.621Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "civic_park",
-      "reason": null,
-      "district": null,
-      "operationMode": "construction",
-      "generation": 3,
+      "task": "repair_trip",
+      "reason": "상업 지구 BLACKOUT: 보호계전기 TRIP",
+      "district": "commercial",
+      "operationMode": "O&M",
+      "generation": 4,
       "completed": false,
-      "completedBlocks": 280,
-      "assignedBlocks": 458,
-      "totalPlaced": 2828,
+      "completedBlocks": null,
+      "assignedBlocks": null,
+      "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T17:16:48.493Z"
+      "updatedAt": "2026-12-16T17:26:39.000Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "civic_park",
-      "reason": null,
-      "district": null,
-      "operationMode": "construction",
-      "generation": 3,
+      "task": "repair_trip",
+      "reason": "상업 지구 BLACKOUT: 보호계전기 TRIP",
+      "district": "commercial",
+      "operationMode": "O&M",
+      "generation": 4,
       "completed": false,
-      "completedBlocks": 200,
-      "assignedBlocks": 442,
-      "totalPlaced": 2739,
+      "completedBlocks": null,
+      "assignedBlocks": null,
+      "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T17:16:42.274Z"
+      "updatedAt": "2026-12-16T17:26:42.860Z"
     },
     {
       "role": "MinerBot1",
       "task": "starting",
       "reason": null,
       "district": null,
-      "operationMode": "construction",
+      "operationMode": "O&M",
       "generation": 2,
       "completed": true,
       "completedBlocks": null,
@@ -1729,18 +1924,18 @@
     },
     {
       "role": "MinerBot2",
-      "task": "starting",
-      "reason": null,
-      "district": null,
-      "operationMode": "construction",
-      "generation": 3,
+      "task": "repair_trip",
+      "reason": "상업 지구 BLACKOUT: 보호계전기 TRIP",
+      "district": "commercial",
+      "operationMode": "O&M",
+      "generation": 4,
       "completed": false,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 209,
-      "resets": 4,
-      "updatedAt": "2026-12-16T16:56:20.673Z"
+      "deliveries": null,
+      "resets": 0,
+      "updatedAt": "2026-12-16T17:27:19.480Z"
     }
   ]
 }
