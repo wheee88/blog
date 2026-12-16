@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:41:17.903Z",
+  "generatedAt": "2026-12-16T11:51:52.548Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1459,14 +1459,14 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T11:41:16.805Z",
-    "timeOfDay": 2914,
+    "updatedAt": "2026-12-16T11:51:46.872Z",
+    "timeOfDay": 15514,
     "phase": 0,
     "completedPhases": [],
     "sources": {
       "baseKw": 0,
       "solarKw": 0,
-      "solarFactor": 0.48,
+      "solarFactor": 0,
       "essKw": 0,
       "totalAvailableKw": 0
     },
@@ -1971,22 +1971,22 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T11:40:57.310Z"
+      "updatedAt": "2026-12-16T11:50:42.412Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "city_main_plant",
+      "task": "city_ess",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 0,
       "completed": false,
-      "completedBlocks": 1300,
-      "assignedBlocks": 1645,
+      "completedBlocks": 598,
+      "assignedBlocks": 788,
       "totalPlaced": 4096,
       "deliveries": null,
-      "resets": 3,
-      "updatedAt": "2026-12-16T11:38:37.689Z"
+      "resets": 4,
+      "updatedAt": "2026-12-16T11:48:39.575Z"
     },
     {
       "role": "BuilderBot2",
@@ -1996,12 +1996,12 @@
       "operationMode": "construction",
       "generation": 0,
       "completed": false,
-      "completedBlocks": 278,
+      "completedBlocks": 368,
       "assignedBlocks": 718,
       "totalPlaced": 4098,
       "deliveries": null,
       "resets": 1,
-      "updatedAt": "2026-12-16T11:40:45.044Z"
+      "updatedAt": "2026-12-16T11:50:29.536Z"
     },
     {
       "role": "MinerBot1",
@@ -2014,9 +2014,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 764,
-      "resets": 0,
-      "updatedAt": "2026-12-16T11:41:15.797Z"
+      "deliveries": 840,
+      "resets": 1,
+      "updatedAt": "2026-12-16T11:51:51.415Z"
     },
     {
       "role": "MinerBot2",
