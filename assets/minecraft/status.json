@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:20:05.163Z",
+  "generatedAt": "2026-12-16T12:30:40.757Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1459,24 +1459,26 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T12:19:57.078Z",
-    "timeOfDay": 1314,
+    "updatedAt": "2026-12-16T12:30:37.151Z",
+    "timeOfDay": 14114,
     "phase": 0,
-    "completedPhases": [],
+    "completedPhases": [
+      0
+    ],
     "sources": {
-      "baseKw": 0,
+      "baseKw": 1050,
       "solarKw": 0,
-      "solarFactor": 0.082,
-      "essKw": 0,
-      "totalAvailableKw": 0
+      "solarFactor": 0,
+      "essKw": -600,
+      "totalAvailableKw": 1050
     },
     "ess": {
-      "socKwh": 800,
+      "socKwh": 805.1,
       "capacityKwh": 1600,
-      "mode": "IDLE"
+      "mode": "CHARGE"
     },
     "totals": {
-      "demandKw": 0,
+      "demandKw": 174,
       "suppliedKw": 0
     },
     "districts": [
@@ -1495,9 +1497,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 0,
+        "demandKw": 174,
         "suppliedKw": 0,
-        "loadPercent": 0,
+        "loadPercent": 11.6,
         "status": "UNCONNECTED",
         "reason": "District 배전선 미완공",
         "trip": null
@@ -1591,7 +1593,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 0,
+        "loadPercent": 11.6,
         "status": "UNCONNECTED"
       },
       {
@@ -1687,7 +1689,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 0,
+        "loadPercent": 45.2,
         "status": "UNCONNECTED"
       },
       {
@@ -1711,7 +1713,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 0,
+        "loadPercent": 11.7,
         "status": "UNCONNECTED"
       },
       {
@@ -1735,7 +1737,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 0,
+        "loadPercent": 20,
         "status": "UNCONNECTED"
       },
       {
@@ -1759,7 +1761,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 0,
+        "loadPercent": 45.5,
         "status": "UNCONNECTED"
       },
       {
@@ -1965,28 +1967,28 @@
       "district": null,
       "operationMode": "construction",
       "generation": 0,
-      "completed": false,
+      "completed": true,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T12:18:12.716Z"
+      "updatedAt": "2026-12-16T12:30:12.799Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "city_main_plant",
+      "task": "all",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 0,
-      "completed": false,
-      "completedBlocks": 1320,
-      "assignedBlocks": 1645,
-      "totalPlaced": 4096,
+      "completed": true,
+      "completedBlocks": null,
+      "assignedBlocks": null,
+      "totalPlaced": 4097,
       "deliveries": null,
-      "resets": 6,
-      "updatedAt": "2026-12-16T12:18:06.747Z"
+      "resets": 7,
+      "updatedAt": "2026-12-16T12:30:07.700Z"
     },
     {
       "role": "BuilderBot2",
@@ -2010,13 +2012,13 @@
       "district": null,
       "operationMode": "construction",
       "generation": 0,
-      "completed": false,
+      "completed": true,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 1119,
+      "deliveries": 1207,
       "resets": 1,
-      "updatedAt": "2026-12-16T12:20:02.860Z"
+      "updatedAt": "2026-12-16T12:30:08.464Z"
     },
     {
       "role": "MinerBot2",
@@ -2025,13 +2027,13 @@
       "district": null,
       "operationMode": "construction",
       "generation": 0,
-      "completed": false,
+      "completed": true,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 962,
+      "deliveries": 1062,
       "resets": 4,
-      "updatedAt": "2026-12-16T12:20:01.536Z"
+      "updatedAt": "2026-12-16T12:30:08.137Z"
     }
   ]
 }
