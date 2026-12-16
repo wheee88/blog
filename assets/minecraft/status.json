@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:07:45.838Z",
+  "generatedAt": "2026-12-16T12:09:33.679Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1459,14 +1459,14 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T12:07:37.002Z",
-    "timeOfDay": 10514,
+    "updatedAt": "2026-12-16T12:09:27.010Z",
+    "timeOfDay": 12714,
     "phase": 0,
     "completedPhases": [],
     "sources": {
       "baseKw": 0,
       "solarKw": 0,
-      "solarFactor": 0.606,
+      "solarFactor": 0.075,
       "essKw": 0,
       "totalAvailableKw": 0
     },
@@ -1971,7 +1971,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T12:06:42.614Z"
+      "updatedAt": "2026-12-16T12:09:27.635Z"
     },
     {
       "role": "BuilderBot1",
@@ -1996,12 +1996,12 @@
       "operationMode": "construction",
       "generation": 0,
       "completed": false,
-      "completedBlocks": 380,
+      "completedBlocks": 540,
       "assignedBlocks": 718,
       "totalPlaced": 4098,
       "deliveries": null,
       "resets": 1,
-      "updatedAt": "2026-12-16T12:06:31.703Z"
+      "updatedAt": "2026-12-16T12:09:24.215Z"
     },
     {
       "role": "MinerBot1",
@@ -2014,9 +2014,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 996,
+      "deliveries": 1014,
       "resets": 1,
-      "updatedAt": "2026-12-16T12:07:41.658Z"
+      "updatedAt": "2026-12-16T12:09:29.764Z"
     },
     {
       "role": "MinerBot2",
@@ -2029,9 +2029,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 839,
+      "deliveries": 857,
       "resets": 4,
-      "updatedAt": "2026-12-16T12:07:42.292Z"
+      "updatedAt": "2026-12-16T12:09:30.386Z"
     }
   ]
 }
