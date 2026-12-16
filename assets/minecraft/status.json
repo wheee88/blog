@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:30:49.111Z",
+  "generatedAt": "2026-12-16T15:41:25.053Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1260,8 +1260,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T15:30:46.548Z",
-    "timeOfDay": 13668,
+    "updatedAt": "2026-12-16T15:41:16.204Z",
+    "timeOfDay": 2250,
     "phase": 1,
     "completedPhases": [
       0,
@@ -1269,10 +1269,10 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
+      "solarKw": 231,
+      "solarFactor": 0.321,
       "essKw": 0,
-      "totalAvailableKw": 1050
+      "totalAvailableKw": 1281
     },
     "ess": {
       "socKwh": 1600,
@@ -1280,8 +1280,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 174,
-      "suppliedKw": 174
+      "demandKw": 209,
+      "suppliedKw": 209
     },
     "districts": [
       {
@@ -1299,9 +1299,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 174,
-        "loadPercent": 11.6,
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1394,8 +1394,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 174,
-        "loadPercent": 11.6,
+        "flowKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED"
       },
       {
@@ -1490,8 +1490,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 61,
-        "loadPercent": 45.2,
+        "flowKw": 74,
+        "loadPercent": 54.8,
         "status": "ENERGIZED"
       },
       {
@@ -1514,8 +1514,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 16,
+        "loadPercent": 13.3,
         "status": "ENERGIZED"
       },
       {
@@ -1538,8 +1538,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 24,
-        "loadPercent": 20,
+        "flowKw": 29,
+        "loadPercent": 24.2,
         "status": "ENERGIZED"
       },
       {
@@ -1562,8 +1562,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 75,
-        "loadPercent": 45.5,
+        "flowKw": 90,
+        "loadPercent": 54.5,
         "status": "ENERGIZED"
       },
       {
@@ -1775,7 +1775,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T15:15:14.793Z"
+      "updatedAt": "2026-12-16T15:41:16.208Z"
     },
     {
       "role": "BuilderBot1",
@@ -1787,10 +1787,10 @@
       "completed": false,
       "completedBlocks": 1060,
       "assignedBlocks": 1838,
-      "totalPlaced": 19,
+      "totalPlaced": 1,
       "deliveries": null,
-      "resets": 1,
-      "updatedAt": "2026-12-16T15:15:14.423Z"
+      "resets": 0,
+      "updatedAt": "2026-12-16T15:40:48.268Z"
     },
     {
       "role": "BuilderBot2",
@@ -1800,12 +1800,12 @@
       "operationMode": "construction",
       "generation": 1,
       "completed": false,
-      "completedBlocks": 780,
+      "completedBlocks": 840,
       "assignedBlocks": 1830,
-      "totalPlaced": 14,
+      "totalPlaced": 39,
       "deliveries": null,
-      "resets": 2,
-      "updatedAt": "2026-12-16T15:07:30.999Z"
+      "resets": 0,
+      "updatedAt": "2026-12-16T15:41:23.606Z"
     },
     {
       "role": "MinerBot1",
@@ -1818,9 +1818,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 514,
+      "deliveries": 7,
       "resets": 0,
-      "updatedAt": "2026-12-16T15:30:43.157Z"
+      "updatedAt": "2026-12-16T15:41:24.274Z"
     },
     {
       "role": "MinerBot2",
@@ -1833,9 +1833,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 515,
+      "deliveries": 1,
       "resets": 0,
-      "updatedAt": "2026-12-16T15:30:48.630Z"
+      "updatedAt": "2026-12-16T15:40:48.277Z"
     }
   ]
 }
