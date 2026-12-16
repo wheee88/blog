@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:09:33.679Z",
+  "generatedAt": "2026-12-16T12:20:05.163Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1459,14 +1459,14 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T12:09:27.010Z",
-    "timeOfDay": 12714,
+    "updatedAt": "2026-12-16T12:19:57.078Z",
+    "timeOfDay": 1314,
     "phase": 0,
     "completedPhases": [],
     "sources": {
       "baseKw": 0,
       "solarKw": 0,
-      "solarFactor": 0.075,
+      "solarFactor": 0.082,
       "essKw": 0,
       "totalAvailableKw": 0
     },
@@ -1971,37 +1971,37 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T12:09:27.635Z"
+      "updatedAt": "2026-12-16T12:18:12.716Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "city_ess",
+      "task": "city_main_plant",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 0,
       "completed": false,
-      "completedBlocks": 598,
-      "assignedBlocks": 788,
+      "completedBlocks": 1320,
+      "assignedBlocks": 1645,
       "totalPlaced": 4096,
       "deliveries": null,
       "resets": 6,
-      "updatedAt": "2026-12-16T12:06:31.149Z"
+      "updatedAt": "2026-12-16T12:18:06.747Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "city_ess",
+      "task": "all",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 0,
-      "completed": false,
-      "completedBlocks": 540,
-      "assignedBlocks": 718,
+      "completed": true,
+      "completedBlocks": null,
+      "assignedBlocks": null,
       "totalPlaced": 4098,
       "deliveries": null,
       "resets": 1,
-      "updatedAt": "2026-12-16T12:09:24.215Z"
+      "updatedAt": "2026-12-16T12:10:21.699Z"
     },
     {
       "role": "MinerBot1",
@@ -2014,9 +2014,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 1014,
+      "deliveries": 1119,
       "resets": 1,
-      "updatedAt": "2026-12-16T12:09:29.764Z"
+      "updatedAt": "2026-12-16T12:20:02.860Z"
     },
     {
       "role": "MinerBot2",
@@ -2029,9 +2029,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 857,
+      "deliveries": 962,
       "resets": 4,
-      "updatedAt": "2026-12-16T12:09:30.386Z"
+      "updatedAt": "2026-12-16T12:20:01.536Z"
     }
   ]
 }
