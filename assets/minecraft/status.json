@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:13:12.075Z",
+  "generatedAt": "2026-12-16T16:23:47.910Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1195,8 +1195,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T16:13:06.396Z",
-    "timeOfDay": 16450,
+    "updatedAt": "2026-12-16T16:23:46.476Z",
+    "timeOfDay": 5270,
     "phase": 2,
     "completedPhases": [
       0,
@@ -1205,10 +1205,10 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 0,
-      "solarFactor": 0,
+      "solarKw": 647,
+      "solarFactor": 0.899,
       "essKw": 0,
-      "totalAvailableKw": 1050
+      "totalAvailableKw": 1697
     },
     "ess": {
       "socKwh": 1600,
@@ -1216,8 +1216,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 638,
-      "suppliedKw": 638
+      "demandKw": 851,
+      "suppliedKw": 209
     },
     "districts": [
       {
@@ -1235,9 +1235,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 174,
-        "loadPercent": 11.6,
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED",
         "reason": "발전소-송전선-변전소-배전선 연결 정상",
         "trip": null
@@ -1301,12 +1301,15 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 464,
-        "suppliedKw": 464,
-        "loadPercent": 58,
-        "status": "ENERGIZED",
-        "reason": "발전소-송전선-변전소-배전선 연결 정상",
-        "trip": null
+        "demandKw": 642,
+        "suppliedKw": 0,
+        "loadPercent": 80.3,
+        "status": "BLACKOUT",
+        "reason": "보호계전기 TRIP",
+        "trip": {
+          "since": "2026-12-16T16:19:46.441Z",
+          "reason": "보호계전기 TRIP"
+        }
       }
     ],
     "lines": [
@@ -1330,8 +1333,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 174,
-        "loadPercent": 11.6,
+        "flowKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED"
       },
       {
@@ -1378,9 +1381,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 464,
-        "loadPercent": 58,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 80.3,
+        "status": "BLACKOUT"
       },
       {
         "id": "transmission_administrative",
@@ -1426,8 +1429,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 61,
-        "loadPercent": 45.2,
+        "flowKw": 74,
+        "loadPercent": 54.8,
         "status": "ENERGIZED"
       },
       {
@@ -1450,8 +1453,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 16,
+        "loadPercent": 13.3,
         "status": "ENERGIZED"
       },
       {
@@ -1474,8 +1477,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 24,
-        "loadPercent": 20,
+        "flowKw": 29,
+        "loadPercent": 24.2,
         "status": "ENERGIZED"
       },
       {
@@ -1498,8 +1501,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 75,
-        "loadPercent": 45.5,
+        "flowKw": 90,
+        "loadPercent": 54.5,
         "status": "ENERGIZED"
       },
       {
@@ -1522,9 +1525,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 257,
-        "loadPercent": 51.9,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 71.9,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_market_cafe",
@@ -1546,9 +1549,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 148,
-        "loadPercent": 51.9,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 71.9,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_commercial_plaza",
@@ -1570,9 +1573,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 59,
-        "loadPercent": 49.2,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 67.5,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_residential_apartment",
@@ -1695,7 +1698,12 @@
         "status": "ENERGIZED"
       }
     ],
-    "trips": {}
+    "trips": {
+      "commercial": {
+        "since": "2026-12-16T16:19:46.441Z",
+        "reason": "보호계전기 TRIP"
+      }
+    }
   },
   "bots": [
     {
@@ -1711,37 +1719,37 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:12:59.591Z"
+      "updatedAt": "2026-12-16T16:23:44.729Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "residential_apartment",
+      "task": "residential_rowhouse",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 2,
       "completed": false,
-      "completedBlocks": 700,
-      "assignedBlocks": 1474,
-      "totalPlaced": 700,
+      "completedBlocks": 220,
+      "assignedBlocks": 843,
+      "totalPlaced": 1690,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:12:57.794Z"
+      "updatedAt": "2026-12-16T16:23:42.385Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "residential_apartment",
+      "task": "residential_rowhouse",
       "reason": null,
       "district": null,
       "operationMode": "construction",
       "generation": 2,
       "completed": false,
-      "completedBlocks": 660,
-      "assignedBlocks": 1364,
-      "totalPlaced": 660,
+      "completedBlocks": 260,
+      "assignedBlocks": 770,
+      "totalPlaced": 1622,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T16:13:08.789Z"
+      "updatedAt": "2026-12-16T16:23:46.072Z"
     },
     {
       "role": "MinerBot1",
@@ -1769,9 +1777,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 74,
-      "resets": 1,
-      "updatedAt": "2026-12-16T16:11:26.538Z"
+      "deliveries": 87,
+      "resets": 2,
+      "updatedAt": "2026-12-16T16:23:06.145Z"
     }
   ]
 }
