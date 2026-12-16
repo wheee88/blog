@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:41:15.918Z",
+  "generatedAt": "2026-12-16T12:51:51.124Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1259,26 +1259,26 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-16T12:41:08.161Z",
-    "timeOfDay": 2742,
+    "updatedAt": "2026-12-16T12:51:48.206Z",
+    "timeOfDay": 15542,
     "phase": 1,
     "completedPhases": [
       0
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 317,
-      "solarFactor": 0.44,
+      "solarKw": 0,
+      "solarFactor": 0,
       "essKw": -600,
-      "totalAvailableKw": 1367
+      "totalAvailableKw": 1050
     },
     "ess": {
-      "socKwh": 913.9,
+      "socKwh": 1022.7,
       "capacityKwh": 1600,
       "mode": "CHARGE"
     },
     "totals": {
-      "demandKw": 209,
+      "demandKw": 174,
       "suppliedKw": 0
     },
     "districts": [
@@ -1297,9 +1297,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 209,
+        "demandKw": 174,
         "suppliedKw": 0,
-        "loadPercent": 13.9,
+        "loadPercent": 11.6,
         "status": "UNCONNECTED",
         "reason": "District 배전선 미완공",
         "trip": null
@@ -1393,7 +1393,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 13.9,
+        "loadPercent": 11.6,
         "status": "UNCONNECTED"
       },
       {
@@ -1489,7 +1489,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 54.8,
+        "loadPercent": 45.2,
         "status": "UNCONNECTED"
       },
       {
@@ -1513,7 +1513,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 13.3,
+        "loadPercent": 11.7,
         "status": "UNCONNECTED"
       },
       {
@@ -1537,7 +1537,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 24.2,
+        "loadPercent": 20,
         "status": "UNCONNECTED"
       },
       {
@@ -1561,7 +1561,7 @@
         ],
         "connected": false,
         "flowKw": 0,
-        "loadPercent": 54.5,
+        "loadPercent": 45.5,
         "status": "UNCONNECTED"
       },
       {
@@ -1773,7 +1773,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T12:38:03.137Z"
+      "updatedAt": "2026-12-16T12:42:03.173Z"
     },
     {
       "role": "BuilderBot1",
@@ -1798,12 +1798,12 @@
       "operationMode": "construction",
       "generation": 1,
       "completed": false,
-      "completedBlocks": 320,
+      "completedBlocks": 700,
       "assignedBlocks": 1830,
-      "totalPlaced": 1,
+      "totalPlaced": 3,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-16T12:38:01.424Z"
+      "updatedAt": "2026-12-16T12:41:55.501Z"
     },
     {
       "role": "MinerBot1",
@@ -1831,9 +1831,9 @@
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
-      "deliveries": 22,
+      "deliveries": 128,
       "resets": 0,
-      "updatedAt": "2026-12-16T12:41:13.781Z"
+      "updatedAt": "2026-12-16T12:51:50.561Z"
     }
   ]
 }
