@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:10:29.562Z",
+  "generatedAt": "2026-12-17T06:21:05.712Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-17T06:10:27.395Z",
-    "timeOfDay": 13276,
+    "updatedAt": "2026-12-17T06:21:01.117Z",
+    "timeOfDay": 1955,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1444,12 +1444,15 @@
       4
     ],
     "sources": {
-      "baseKw": 683,
-      "gasDerate": 0.65,
-      "solarKw": 0,
-      "solarFactor": 0,
+      "baseKw": 630,
+      "gasDerate": 0.6,
+      "gasDerateRaw": 0,
+      "gasDerateFloor": 0.6,
+      "nominalBaseKw": 1050,
+      "solarKw": 178,
+      "solarFactor": 0.247,
       "essKw": 0,
-      "totalAvailableKw": 683
+      "totalAvailableKw": 808
     },
     "ess": {
       "socKwh": 0,
@@ -1457,8 +1460,10 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 1304,
-      "suppliedKw": 683
+      "demandKw": 1526,
+      "suppliedKw": 808,
+      "availableKw": 808,
+      "deficitKw": 718
     },
     "districts": [
       {
@@ -1476,9 +1481,9 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 174,
-        "suppliedKw": 174,
-        "loadPercent": 11.6,
+        "demandKw": 209,
+        "suppliedKw": 209,
+        "loadPercent": 13.9,
         "status": "ENERGIZED",
         "reason": "정상 공급: source_bus→utility",
         "via": [
@@ -1489,7 +1494,8 @@
           "source_bus",
           "utility"
         ],
-        "trip": null
+        "trip": null,
+        "blackoutCause": null
       },
       {
         "id": "residential",
@@ -1506,11 +1512,11 @@
           "z": 51
         },
         "capacityKw": 650,
-        "demandKw": 566,
-        "suppliedKw": 409,
-        "loadPercent": 87.1,
+        "demandKw": 345,
+        "suppliedKw": 269,
+        "loadPercent": 53.1,
         "status": "PARTIAL",
-        "reason": "용량/발전 제약으로 157 kW 부하 차감",
+        "reason": "용량/발전 제약으로 76 kW 부하 차감",
         "via": [
           "source_bus",
           "utility",
@@ -1521,7 +1527,8 @@
           "utility",
           "residential"
         ],
-        "trip": null
+        "trip": null,
+        "blackoutCause": "SUPPLY_SHORTAGE"
       },
       {
         "id": "commercial",
@@ -1538,11 +1545,11 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 464,
+        "demandKw": 642,
         "suppliedKw": 0,
-        "loadPercent": 58,
+        "loadPercent": 80.3,
         "status": "BLACKOUT",
-        "reason": "살아 있는 공급 경로 또는 발전량 없음",
+        "reason": "발전량·용량 부족(가용 808 kW < 수요 1526 kW) — 계통 고장 아님",
         "via": [
           "source_bus",
           "utility",
@@ -1553,7 +1560,8 @@
           "utility",
           "commercial"
         ],
-        "trip": null
+        "trip": null,
+        "blackoutCause": "SUPPLY_SHORTAGE"
       },
       {
         "id": "administrative",
@@ -1570,9 +1578,9 @@
           "z": 71
         },
         "capacityKw": 700,
-        "demandKw": 100,
-        "suppliedKw": 100,
-        "loadPercent": 14.3,
+        "demandKw": 330,
+        "suppliedKw": 330,
+        "loadPercent": 47.1,
         "status": "ENERGIZED",
         "reason": "정상 공급: source_bus→utility→administrative",
         "via": [
@@ -1585,7 +1593,8 @@
           "utility",
           "administrative"
         ],
-        "trip": null
+        "trip": null,
+        "blackoutCause": null
       }
     ],
     "lines": [
@@ -1611,8 +1620,8 @@
         ],
         "district": "utility",
         "status": "ENERGIZED",
-        "flowKw": 683,
-        "loadPercent": 28.5,
+        "flowKw": 808,
+        "loadPercent": 33.7,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1639,8 +1648,8 @@
         ],
         "district": "residential",
         "status": "ENERGIZED",
-        "flowKw": 409,
-        "loadPercent": 22.7,
+        "flowKw": 269,
+        "loadPercent": 14.9,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1756,8 +1765,8 @@
         ],
         "district": "administrative",
         "status": "ENERGIZED",
-        "flowKw": 100,
-        "loadPercent": 7.1,
+        "flowKw": 330,
+        "loadPercent": 23.6,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1815,8 +1824,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 61,
-        "loadPercent": 45.2,
+        "flowKw": 74,
+        "loadPercent": 54.8,
         "status": "ENERGIZED"
       },
       {
@@ -1839,8 +1848,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 16,
+        "loadPercent": 13.3,
         "status": "ENERGIZED"
       },
       {
@@ -1863,8 +1872,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 24,
-        "loadPercent": 20,
+        "flowKw": 29,
+        "loadPercent": 24.2,
         "status": "ENERGIZED"
       },
       {
@@ -1887,8 +1896,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 75,
-        "loadPercent": 45.5,
+        "flowKw": 90,
+        "loadPercent": 54.5,
         "status": "ENERGIZED"
       },
       {
@@ -1983,8 +1992,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 205,
-        "loadPercent": 56.9,
+        "flowKw": 135,
+        "loadPercent": 37.5,
         "status": "PARTIAL"
       },
       {
@@ -2007,8 +2016,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 124,
-        "loadPercent": 56.9,
+        "flowKw": 81,
+        "loadPercent": 37.2,
         "status": "PARTIAL"
       },
       {
@@ -2031,8 +2040,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 81,
-        "loadPercent": 56.6,
+        "flowKw": 53,
+        "loadPercent": 37.1,
         "status": "PARTIAL"
       },
       {
@@ -2055,8 +2064,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 86,
-        "loadPercent": 20.1,
+        "flowKw": 285,
+        "loadPercent": 66.6,
         "status": "ENERGIZED"
       },
       {
@@ -2079,8 +2088,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 14,
-        "loadPercent": 11.7,
+        "flowKw": 45,
+        "loadPercent": 37.5,
         "status": "ENERGIZED"
       }
     ],
@@ -2089,6 +2098,21 @@
   "bots": [
     {
       "role": "ArchitectBot",
+      "task": "monitor_grid",
+      "reason": null,
+      "district": null,
+      "operationMode": "O&M",
+      "generation": 4,
+      "completed": false,
+      "completedBlocks": null,
+      "assignedBlocks": null,
+      "totalPlaced": null,
+      "deliveries": null,
+      "resets": 0,
+      "updatedAt": "2026-12-17T06:21:01.123Z"
+    },
+    {
+      "role": "BuilderBot1",
       "task": "reconnecting",
       "reason": "60초 백오프 후 서버 재접속",
       "district": null,
@@ -2099,58 +2123,41 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T06:10:28.976Z"
-    },
-    {
-      "role": "BuilderBot1",
-      "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 1304 kW",
-      "district": "residential",
-      "operationMode": "O&M",
-      "generation": 4,
-      "completed": false,
-      "completedBlocks": null,
-      "assignedBlocks": null,
-      "totalPlaced": null,
-      "deliveries": null,
-      "resets": 0,
-      "updatedAt": "2026-12-17T06:10:26.960Z"
+      "updatedAt": "2026-12-17T06:21:05.509Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "patrol_water_gas",
-      "reason": "유틸리티 지구 수도·가스 펌프·밸브 예방 순찰",
-      "district": "utility",
+      "task": "reconnecting",
+      "reason": "60초 백오프 후 서버 재접속",
+      "district": null,
       "operationMode": "O&M",
-      "generation": 4,
       "completed": false,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T06:10:27.399Z"
+      "updatedAt": "2026-12-17T06:21:05.464Z"
     },
     {
       "role": "MinerBot1",
-      "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 746 kW < 수요 1526 kW",
-      "district": "residential",
+      "task": "reconnecting",
+      "reason": "60초 백오프 후 서버 재접속",
+      "district": null,
       "operationMode": "O&M",
-      "generation": 4,
       "completed": false,
       "completedBlocks": null,
       "assignedBlocks": null,
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T06:10:05.668Z"
+      "updatedAt": "2026-12-17T06:21:05.062Z"
     },
     {
       "role": "MinerBot2",
-      "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 708 kW < 수요 1526 kW",
-      "district": "residential",
+      "task": "repair_trip",
+      "reason": "상업 지구 BLACKOUT: 발전량·용량 부족(가용 808 kW < 수요 1526 kW) — 계통 고장 아님",
+      "district": "commercial",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2159,7 +2166,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T06:10:14.102Z"
+      "updatedAt": "2026-12-17T06:21:04.205Z"
     }
   ]
 }
