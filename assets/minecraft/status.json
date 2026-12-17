@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:49:18.405Z",
+  "generatedAt": "2026-12-17T05:59:53.805Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-17T05:49:15.950Z",
-    "timeOfDay": 11851,
+    "updatedAt": "2026-12-17T05:59:46.038Z",
+    "timeOfDay": 451,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1446,10 +1446,10 @@
     "sources": {
       "baseKw": 0,
       "gasDerate": 0,
-      "solarKw": 213,
-      "solarFactor": 0.296,
+      "solarKw": 0,
+      "solarFactor": 0,
       "essKw": 0,
-      "totalAvailableKw": 213
+      "totalAvailableKw": 0
     },
     "ess": {
       "socKwh": 0,
@@ -1457,8 +1457,8 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 1526,
-      "suppliedKw": 213
+      "demandKw": 933,
+      "suppliedKw": 0
     },
     "districts": [
       {
@@ -1476,11 +1476,11 @@
           "z": 51
         },
         "capacityKw": 1500,
-        "demandKw": 209,
-        "suppliedKw": 209,
-        "loadPercent": 13.9,
-        "status": "ENERGIZED",
-        "reason": "정상 공급: source_bus→utility",
+        "demandKw": 174,
+        "suppliedKw": 0,
+        "loadPercent": 11.6,
+        "status": "BLACKOUT",
+        "reason": "살아 있는 공급 경로 또는 발전량 없음",
         "via": [
           "source_bus",
           "utility"
@@ -1506,9 +1506,9 @@
           "z": 51
         },
         "capacityKw": 650,
-        "demandKw": 345,
+        "demandKw": 433,
         "suppliedKw": 0,
-        "loadPercent": 53.1,
+        "loadPercent": 66.6,
         "status": "BLACKOUT",
         "reason": "살아 있는 공급 경로 또는 발전량 없음",
         "via": [
@@ -1538,9 +1538,9 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 642,
+        "demandKw": 226,
         "suppliedKw": 0,
-        "loadPercent": 80.3,
+        "loadPercent": 28.3,
         "status": "BLACKOUT",
         "reason": "살아 있는 공급 경로 또는 발전량 없음",
         "via": [
@@ -1570,11 +1570,11 @@
           "z": 71
         },
         "capacityKw": 700,
-        "demandKw": 330,
-        "suppliedKw": 4,
-        "loadPercent": 47.1,
-        "status": "PARTIAL",
-        "reason": "용량/발전 제약으로 326 kW 부하 차감",
+        "demandKw": 100,
+        "suppliedKw": 0,
+        "loadPercent": 14.3,
+        "status": "BLACKOUT",
+        "reason": "살아 있는 공급 경로 또는 발전량 없음",
         "via": [
           "source_bus",
           "utility",
@@ -1611,8 +1611,8 @@
         ],
         "district": "utility",
         "status": "ENERGIZED",
-        "flowKw": 213,
-        "loadPercent": 8.9,
+        "flowKw": 0,
+        "loadPercent": 0,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1756,8 +1756,8 @@
         ],
         "district": "administrative",
         "status": "ENERGIZED",
-        "flowKw": 4,
-        "loadPercent": 0.3,
+        "flowKw": 0,
+        "loadPercent": 0,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1815,9 +1815,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 74,
-        "loadPercent": 54.8,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 0,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_city_solar_farm",
@@ -1839,9 +1839,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 16,
-        "loadPercent": 13.3,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 0,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_city_ess",
@@ -1863,9 +1863,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 29,
-        "loadPercent": 24.2,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 0,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_city_water_reserve",
@@ -1887,9 +1887,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 90,
-        "loadPercent": 54.5,
-        "status": "ENERGIZED"
+        "flowKw": 0,
+        "loadPercent": 0,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_commercial_complex",
@@ -2055,9 +2055,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 3,
-        "loadPercent": 0.7,
-        "status": "PARTIAL"
+        "flowKw": 0,
+        "loadPercent": 0,
+        "status": "BLACKOUT"
       },
       {
         "id": "distribution_civic_park",
@@ -2079,9 +2079,9 @@
           }
         ],
         "connected": true,
-        "flowKw": 1,
-        "loadPercent": 0.8,
-        "status": "PARTIAL"
+        "flowKw": 0,
+        "loadPercent": 0,
+        "status": "BLACKOUT"
       }
     ],
     "trips": {}
@@ -2090,7 +2090,7 @@
     {
       "role": "ArchitectBot",
       "task": "monitor_city_and_grid",
-      "reason": "전력 이상 3 · 수도 이상 4 · 가스 이상 3",
+      "reason": "전력 이상 4 · 수도 이상 4 · 가스 이상 3",
       "district": null,
       "operationMode": "O&M",
       "generation": 4,
@@ -2100,13 +2100,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T05:49:17.444Z"
+      "updatedAt": "2026-12-17T05:59:52.764Z"
     },
     {
       "role": "BuilderBot1",
       "task": "repair_trip",
-      "reason": "주거 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
-      "district": "residential",
+      "reason": "유틸리티 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
+      "district": "utility",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2115,13 +2115,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T05:49:13.517Z"
+      "updatedAt": "2026-12-17T05:59:49.250Z"
     },
     {
       "role": "BuilderBot2",
       "task": "repair_trip",
-      "reason": "주거 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
-      "district": "residential",
+      "reason": "유틸리티 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
+      "district": "utility",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2130,13 +2130,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T05:49:15.603Z"
+      "updatedAt": "2026-12-17T05:59:49.445Z"
     },
     {
       "role": "MinerBot1",
       "task": "repair_trip",
-      "reason": "주거 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
-      "district": "residential",
+      "reason": "유틸리티 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
+      "district": "utility",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2145,13 +2145,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T05:49:11.240Z"
+      "updatedAt": "2026-12-17T05:59:53.012Z"
     },
     {
       "role": "MinerBot2",
       "task": "repair_trip",
-      "reason": "주거 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
-      "district": "residential",
+      "reason": "유틸리티 지구 BLACKOUT: 살아 있는 공급 경로 또는 발전량 없음",
+      "district": "utility",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2160,7 +2160,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T05:49:15.616Z"
+      "updatedAt": "2026-12-17T05:59:43.916Z"
     }
   ]
 }
