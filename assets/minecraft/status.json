@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:59:48.812Z",
+  "generatedAt": "2026-12-17T03:10:24.530Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1195,8 +1195,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-17T02:59:40.850Z",
-    "timeOfDay": 352,
+    "updatedAt": "2026-12-17T03:10:21.352Z",
+    "timeOfDay": 13152,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1209,17 +1209,17 @@
       "baseKw": 1050,
       "solarKw": 0,
       "solarFactor": 0,
-      "essKw": -117,
-      "totalAvailableKw": 1050
+      "essKw": 254,
+      "totalAvailableKw": 1304
     },
     "ess": {
-      "socKwh": 1301.6,
+      "socKwh": 1299.1,
       "capacityKwh": 1600,
-      "mode": "CHARGE"
+      "mode": "DISCHARGE"
     },
     "totals": {
-      "demandKw": 933,
-      "suppliedKw": 933
+      "demandKw": 1304,
+      "suppliedKw": 1304
     },
     "districts": [
       {
@@ -1267,9 +1267,9 @@
           "z": 51
         },
         "capacityKw": 650,
-        "demandKw": 433,
-        "suppliedKw": 433,
-        "loadPercent": 66.6,
+        "demandKw": 566,
+        "suppliedKw": 566,
+        "loadPercent": 87.1,
         "status": "ENERGIZED",
         "reason": "정상 공급: source_bus→utility→residential",
         "via": [
@@ -1299,9 +1299,9 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 226,
-        "suppliedKw": 226,
-        "loadPercent": 28.3,
+        "demandKw": 464,
+        "suppliedKw": 464,
+        "loadPercent": 58,
         "status": "ENERGIZED",
         "reason": "정상 공급: source_bus→utility→commercial",
         "via": [
@@ -1372,8 +1372,8 @@
         ],
         "district": "utility",
         "status": "ENERGIZED",
-        "flowKw": 933,
-        "loadPercent": 38.9,
+        "flowKw": 1304,
+        "loadPercent": 54.3,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1400,8 +1400,8 @@
         ],
         "district": "residential",
         "status": "ENERGIZED",
-        "flowKw": 433,
-        "loadPercent": 24.1,
+        "flowKw": 566,
+        "loadPercent": 31.4,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1484,8 +1484,8 @@
         ],
         "district": "utility",
         "status": "ENERGIZED",
-        "flowKw": 226,
-        "loadPercent": 12.6,
+        "flowKw": 464,
+        "loadPercent": 25.8,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1672,8 +1672,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 125,
-        "loadPercent": 25.3,
+        "flowKw": 257,
+        "loadPercent": 51.9,
         "status": "ENERGIZED"
       },
       {
@@ -1696,8 +1696,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 72,
-        "loadPercent": 25.3,
+        "flowKw": 148,
+        "loadPercent": 51.9,
         "status": "ENERGIZED"
       },
       {
@@ -1720,8 +1720,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 29,
-        "loadPercent": 24.2,
+        "flowKw": 59,
+        "loadPercent": 49.2,
         "status": "ENERGIZED"
       },
       {
@@ -1744,8 +1744,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 216,
-        "loadPercent": 60,
+        "flowKw": 283,
+        "loadPercent": 78.6,
         "status": "ENERGIZED"
       },
       {
@@ -1768,8 +1768,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 131,
-        "loadPercent": 60.1,
+        "flowKw": 171,
+        "loadPercent": 78.4,
         "status": "ENERGIZED"
       },
       {
@@ -1792,8 +1792,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 86,
-        "loadPercent": 60.1,
+        "flowKw": 112,
+        "loadPercent": 78.3,
         "status": "ENERGIZED"
       },
       {
@@ -1861,10 +1861,25 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T02:59:47.297Z"
+      "updatedAt": "2026-12-17T03:10:22.466Z"
     },
     {
       "role": "BuilderBot1",
+      "task": "patrol",
+      "reason": "상업 지구 예방 순찰",
+      "district": "commercial",
+      "operationMode": "O&M",
+      "generation": 4,
+      "completed": false,
+      "completedBlocks": null,
+      "assignedBlocks": null,
+      "totalPlaced": null,
+      "deliveries": null,
+      "resets": 0,
+      "updatedAt": "2026-12-17T03:10:21.811Z"
+    },
+    {
+      "role": "BuilderBot2",
       "task": "patrol",
       "reason": "주거 지구 예방 순찰",
       "district": "residential",
@@ -1876,10 +1891,10 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T02:59:34.092Z"
+      "updatedAt": "2026-12-17T03:10:14.007Z"
     },
     {
-      "role": "BuilderBot2",
+      "role": "MinerBot1",
       "task": "patrol",
       "reason": "유틸리티 지구 예방 순찰",
       "district": "utility",
@@ -1891,28 +1906,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T02:59:35.719Z"
-    },
-    {
-      "role": "MinerBot1",
-      "task": "patrol",
-      "reason": "행정 지구 예방 순찰",
-      "district": "administrative",
-      "operationMode": "O&M",
-      "generation": 4,
-      "completed": false,
-      "completedBlocks": null,
-      "assignedBlocks": null,
-      "totalPlaced": null,
-      "deliveries": null,
-      "resets": 0,
-      "updatedAt": "2026-12-17T02:59:37.763Z"
+      "updatedAt": "2026-12-17T03:10:21.697Z"
     },
     {
       "role": "MinerBot2",
       "task": "patrol",
-      "reason": "행정 지구 예방 순찰",
-      "district": "administrative",
+      "reason": "주거 지구 예방 순찰",
+      "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -1921,7 +1921,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T02:59:35.010Z"
+      "updatedAt": "2026-12-17T03:10:11.266Z"
     }
   ]
 }
