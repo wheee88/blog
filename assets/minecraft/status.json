@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:10:14.528Z",
+  "generatedAt": "2026-12-17T00:20:51.006Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1349,8 +1349,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-17T00:10:11.306Z",
-    "timeOfDay": 12950,
+    "updatedAt": "2026-12-17T00:20:41.412Z",
+    "timeOfDay": 1550,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1361,13 +1361,13 @@
     ],
     "sources": {
       "baseKw": 1050,
-      "solarKw": 9,
-      "solarFactor": 0.013,
-      "essKw": 467,
+      "solarKw": 103,
+      "solarFactor": 0.143,
+      "essKw": 373,
       "totalAvailableKw": 1526
     },
     "ess": {
-      "socKwh": 1389.1,
+      "socKwh": 1378.8,
       "capacityKwh": 1600,
       "mode": "DISCHARGE"
     },
@@ -1935,7 +1935,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-17T00:09:35.012Z"
+      "updatedAt": "2026-12-17T00:20:15.710Z"
     }
   ]
 }
