@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:50:10.631Z",
+  "generatedAt": "2026-12-19T10:00:46.560Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-19T09:50:10.385Z",
-    "timeOfDay": 12935,
+    "updatedAt": "2026-12-19T10:00:40.472Z",
+    "timeOfDay": 1555,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1449,10 +1449,10 @@
       "gasDerateRaw": 0.65,
       "gasDerateFloor": 0.6,
       "nominalBaseKw": 1050,
-      "solarKw": 12,
-      "solarFactor": 0.017,
+      "solarKw": 104,
+      "solarFactor": 0.145,
       "essKw": 0,
-      "totalAvailableKw": 695
+      "totalAvailableKw": 787
     },
     "ess": {
       "socKwh": 0,
@@ -1461,9 +1461,9 @@
     },
     "totals": {
       "demandKw": 1526,
-      "suppliedKw": 695,
-      "availableKw": 695,
-      "deficitKw": 831
+      "suppliedKw": 787,
+      "availableKw": 787,
+      "deficitKw": 739
     },
     "districts": [
       {
@@ -1513,10 +1513,10 @@
         },
         "capacityKw": 650,
         "demandKw": 345,
-        "suppliedKw": 156,
+        "suppliedKw": 248,
         "loadPercent": 53.1,
         "status": "PARTIAL",
-        "reason": "용량/발전 제약으로 189 kW 부하 차감",
+        "reason": "용량/발전 제약으로 97 kW 부하 차감",
         "via": [
           "source_bus",
           "utility",
@@ -1549,7 +1549,7 @@
         "suppliedKw": 0,
         "loadPercent": 80.3,
         "status": "BLACKOUT",
-        "reason": "발전량·용량 부족(가용 695 kW < 수요 1526 kW) — 계통 고장 아님",
+        "reason": "발전량·용량 부족(가용 787 kW < 수요 1526 kW) — 계통 고장 아님",
         "via": [
           "source_bus",
           "utility",
@@ -1620,8 +1620,8 @@
         ],
         "district": "utility",
         "status": "ENERGIZED",
-        "flowKw": 695,
-        "loadPercent": 29,
+        "flowKw": 787,
+        "loadPercent": 32.8,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1648,8 +1648,8 @@
         ],
         "district": "residential",
         "status": "ENERGIZED",
-        "flowKw": 156,
-        "loadPercent": 8.7,
+        "flowKw": 248,
+        "loadPercent": 13.8,
         "energized": true,
         "breaker": "CLOSED",
         "connected": true
@@ -1992,8 +1992,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 78,
-        "loadPercent": 21.7,
+        "flowKw": 124,
+        "loadPercent": 34.4,
         "status": "PARTIAL"
       },
       {
@@ -2016,8 +2016,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 47,
-        "loadPercent": 21.6,
+        "flowKw": 75,
+        "loadPercent": 34.4,
         "status": "PARTIAL"
       },
       {
@@ -2040,8 +2040,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 31,
-        "loadPercent": 21.7,
+        "flowKw": 49,
+        "loadPercent": 34.3,
         "status": "PARTIAL"
       },
       {
@@ -2099,7 +2099,7 @@
     {
       "role": "ArchitectBot",
       "task": "monitor_city_and_grid",
-      "reason": "전력 이상 2 (발전량 부족: 가용 733 kW < 수요 1526 kW) · 수도 이상 4 · 가스 이상 3",
+      "reason": "전력 이상 2 (발전량 부족: 가용 787 kW < 수요 1526 kW) · 수도 이상 4 · 가스 이상 3",
       "district": null,
       "operationMode": "O&M",
       "generation": 4,
@@ -2109,12 +2109,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T09:50:06.024Z"
+      "updatedAt": "2026-12-19T10:00:46.181Z"
     },
     {
       "role": "BuilderBot1",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 733 kW < 수요 1526 kW",
+      "reason": "주거 지구 발전량 부족: 가용 750 kW < 수요 1526 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2124,12 +2124,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T09:50:03.059Z"
+      "updatedAt": "2026-12-19T10:00:33.935Z"
     },
     {
       "role": "BuilderBot2",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 733 kW < 수요 1526 kW",
+      "reason": "주거 지구 발전량 부족: 가용 750 kW < 수요 1526 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2139,12 +2139,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T09:50:01.813Z"
+      "updatedAt": "2026-12-19T10:00:37.911Z"
     },
     {
       "role": "MinerBot1",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 770 kW < 수요 1526 kW",
+      "reason": "주거 지구 발전량 부족: 가용 712 kW < 수요 1526 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2154,12 +2154,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T09:49:58.667Z"
+      "updatedAt": "2026-12-19T10:00:29.670Z"
     },
     {
       "role": "MinerBot2",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 770 kW < 수요 1526 kW",
+      "reason": "주거 지구 발전량 부족: 가용 750 kW < 수요 1526 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2169,7 +2169,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T09:49:58.977Z"
+      "updatedAt": "2026-12-19T10:00:37.168Z"
     }
   ]
 }
