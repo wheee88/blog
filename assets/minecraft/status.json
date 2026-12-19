@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:20:08.747Z",
+  "generatedAt": "2026-12-19T05:30:44.736Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-19T05:20:08.185Z",
-    "timeOfDay": 895,
+    "updatedAt": "2026-12-19T05:30:38.265Z",
+    "timeOfDay": 13495,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1460,10 +1460,10 @@
       "mode": "IDLE"
     },
     "totals": {
-      "demandKw": 933,
+      "demandKw": 1304,
       "suppliedKw": 683,
       "availableKw": 683,
-      "deficitKw": 250
+      "deficitKw": 621
     },
     "districts": [
       {
@@ -1512,11 +1512,11 @@
           "z": 51
         },
         "capacityKw": 650,
-        "demandKw": 433,
+        "demandKw": 566,
         "suppliedKw": 409,
-        "loadPercent": 66.6,
+        "loadPercent": 87.1,
         "status": "PARTIAL",
-        "reason": "용량/발전 제약으로 24 kW 부하 차감",
+        "reason": "용량/발전 제약으로 157 kW 부하 차감",
         "via": [
           "source_bus",
           "utility",
@@ -1545,11 +1545,11 @@
           "z": 71
         },
         "capacityKw": 800,
-        "demandKw": 226,
+        "demandKw": 464,
         "suppliedKw": 0,
-        "loadPercent": 28.3,
+        "loadPercent": 58,
         "status": "BLACKOUT",
-        "reason": "발전량·용량 부족(가용 683 kW < 수요 933 kW) — 계통 고장 아님",
+        "reason": "발전량·용량 부족(가용 683 kW < 수요 1304 kW) — 계통 고장 아님",
         "via": [
           "source_bus",
           "utility",
@@ -1992,8 +1992,8 @@
           }
         ],
         "connected": true,
-        "flowKw": 204,
-        "loadPercent": 56.7,
+        "flowKw": 205,
+        "loadPercent": 56.9,
         "status": "PARTIAL"
       },
       {
@@ -2099,7 +2099,7 @@
     {
       "role": "ArchitectBot",
       "task": "monitor_city_and_grid",
-      "reason": "전력 이상 2 (발전량 부족: 가용 683 kW < 수요 933 kW) · 수도 이상 4 · 가스 이상 3",
+      "reason": "전력 이상 2 (발전량 부족: 가용 683 kW < 수요 1304 kW) · 수도 이상 4 · 가스 이상 3",
       "district": null,
       "operationMode": "O&M",
       "generation": 4,
@@ -2109,12 +2109,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T05:20:06.249Z"
+      "updatedAt": "2026-12-19T05:30:41.432Z"
     },
     {
       "role": "BuilderBot1",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 933 kW",
+      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 1304 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2124,12 +2124,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T05:20:02.298Z"
+      "updatedAt": "2026-12-19T05:30:31.307Z"
     },
     {
       "role": "BuilderBot2",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 933 kW",
+      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 1304 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2139,12 +2139,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T05:19:56.630Z"
+      "updatedAt": "2026-12-19T05:30:41.796Z"
     },
     {
       "role": "MinerBot1",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 933 kW",
+      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 1304 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2154,12 +2154,12 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T05:19:58.546Z"
+      "updatedAt": "2026-12-19T05:30:40.223Z"
     },
     {
       "role": "MinerBot2",
       "task": "monitor_deficit",
-      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 933 kW",
+      "reason": "주거 지구 발전량 부족: 가용 683 kW < 수요 1304 kW",
       "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
@@ -2169,7 +2169,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-19T05:20:05.919Z"
+      "updatedAt": "2026-12-19T05:30:36.009Z"
     }
   ]
 }
