@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:50:11.173Z",
+  "generatedAt": "2026-12-21T13:00:46.821Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-21T12:50:08.182Z",
-    "timeOfDay": 12917,
+    "updatedAt": "2026-12-21T13:00:38.246Z",
+    "timeOfDay": 1517,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1449,13 +1449,13 @@
       "gasDerateRaw": 1,
       "gasDerateFloor": 0.6,
       "nominalBaseKw": 1050,
-      "solarKw": 16,
-      "solarFactor": 0.022,
-      "essKw": 460,
+      "solarKw": 97,
+      "solarFactor": 0.135,
+      "essKw": 379,
       "totalAvailableKw": 1526
     },
     "ess": {
-      "socKwh": 7.3,
+      "socKwh": 6.9,
       "capacityKwh": 1600,
       "mode": "DISCHARGE"
     },
@@ -2109,7 +2109,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T12:50:06.336Z"
+      "updatedAt": "2026-12-21T13:00:46.522Z"
     },
     {
       "role": "BuilderBot1",
@@ -2124,13 +2124,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T12:49:56.042Z"
+      "updatedAt": "2026-12-21T13:00:37.608Z"
     },
     {
       "role": "BuilderBot2",
-      "task": "patrol_water_gas",
-      "reason": "유틸리티 지구 수도·가스 펌프·밸브 예방 순찰",
-      "district": "utility",
+      "task": "patrol",
+      "reason": "전력·수도·가스 설비 예방 순찰",
+      "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2139,7 +2139,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T12:49:57.084Z"
+      "updatedAt": "2026-12-21T13:00:45.782Z"
     },
     {
       "role": "MinerBot1",
@@ -2154,13 +2154,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T12:49:59.229Z"
+      "updatedAt": "2026-12-21T13:00:33.111Z"
     },
     {
       "role": "MinerBot2",
-      "task": "patrol_water_gas",
-      "reason": "유틸리티 지구 수도·가스 펌프·밸브 예방 순찰",
-      "district": "utility",
+      "task": "patrol",
+      "reason": "전력·수도·가스 설비 예방 순찰",
+      "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2169,7 +2169,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T12:49:56.630Z"
+      "updatedAt": "2026-12-21T13:00:44.398Z"
     }
   ]
 }
