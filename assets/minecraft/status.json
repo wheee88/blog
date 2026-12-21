@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:50:11.330Z",
+  "generatedAt": "2026-12-21T10:00:47.648Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-21T09:50:06.798Z",
-    "timeOfDay": 12877,
+    "updatedAt": "2026-12-21T10:00:46.898Z",
+    "timeOfDay": 1677,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1449,13 +1449,13 @@
       "gasDerateRaw": 1,
       "gasDerateFloor": 0.6,
       "nominalBaseKw": 1050,
-      "solarKw": 23,
-      "solarFactor": 0.032,
-      "essKw": 453,
+      "solarKw": 127,
+      "solarFactor": 0.176,
+      "essKw": 349,
       "totalAvailableKw": 1526
     },
     "ess": {
-      "socKwh": 7.5,
+      "socKwh": 5.9,
       "capacityKwh": 1600,
       "mode": "DISCHARGE"
     },
@@ -2109,7 +2109,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T09:50:08.350Z"
+      "updatedAt": "2026-12-21T10:00:43.518Z"
     },
     {
       "role": "BuilderBot1",
@@ -2124,7 +2124,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T09:50:00.757Z"
+      "updatedAt": "2026-12-21T10:00:39.737Z"
     },
     {
       "role": "BuilderBot2",
@@ -2139,7 +2139,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T09:50:00.372Z"
+      "updatedAt": "2026-12-21T10:00:39.972Z"
     },
     {
       "role": "MinerBot1",
@@ -2154,13 +2154,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T09:50:01.175Z"
+      "updatedAt": "2026-12-21T10:00:44.244Z"
     },
     {
       "role": "MinerBot2",
-      "task": "patrol_water_gas",
-      "reason": "유틸리티 지구 수도·가스 펌프·밸브 예방 순찰",
-      "district": "utility",
+      "task": "patrol",
+      "reason": "전력·수도·가스 설비 예방 순찰",
+      "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2169,7 +2169,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T09:49:54.085Z"
+      "updatedAt": "2026-12-21T10:00:37.213Z"
     }
   ]
 }
