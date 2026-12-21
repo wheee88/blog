@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:50:17.376Z",
+  "generatedAt": "2026-12-21T22:00:52.897Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-21T21:50:12.646Z",
-    "timeOfDay": 12997,
+    "updatedAt": "2026-12-21T22:00:52.634Z",
+    "timeOfDay": 1797,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1449,13 +1449,13 @@
       "gasDerateRaw": 1,
       "gasDerateFloor": 0.6,
       "nominalBaseKw": 1050,
-      "solarKw": 1,
-      "solarFactor": 0.001,
-      "essKw": 475,
+      "solarKw": 149,
+      "solarFactor": 0.207,
+      "essKw": 327,
       "totalAvailableKw": 1526
     },
     "ess": {
-      "socKwh": 8.1,
+      "socKwh": 6.3,
       "capacityKwh": 1600,
       "mode": "DISCHARGE"
     },
@@ -2109,7 +2109,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T21:50:15.241Z"
+      "updatedAt": "2026-12-21T22:00:50.321Z"
     },
     {
       "role": "BuilderBot1",
@@ -2124,7 +2124,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T21:50:00.524Z"
+      "updatedAt": "2026-12-21T22:00:39.763Z"
     },
     {
       "role": "BuilderBot2",
@@ -2139,13 +2139,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T21:50:16.534Z"
+      "updatedAt": "2026-12-21T22:00:51.149Z"
     },
     {
       "role": "MinerBot1",
-      "task": "patrol",
-      "reason": "전력·수도·가스 설비 예방 순찰",
-      "district": "residential",
+      "task": "patrol_water_gas",
+      "reason": "유틸리티 지구 수도·가스 펌프·밸브 예방 순찰",
+      "district": "utility",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2154,7 +2154,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T21:50:16.479Z"
+      "updatedAt": "2026-12-21T22:00:51.329Z"
     },
     {
       "role": "MinerBot2",
@@ -2169,7 +2169,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-21T21:50:16.939Z"
+      "updatedAt": "2026-12-21T22:00:50.336Z"
     }
   ]
 }
