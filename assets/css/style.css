@@ -966,9 +966,40 @@ html[data-gate="open"] .gate {
 }
 
 .gate-sub {
-  margin: 10px 0 26px;
+  margin: 10px 0 20px;
   font-size: 0.95rem;
   color: var(--text-soft);
+}
+
+.gate-question {
+  margin: 0 0 16px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.gate-next {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-soft);
+  font: inherit;
+  font-size: 0.88rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.gate-next:hover,
+.gate-next:focus-visible {
+  color: var(--text);
 }
 
 .gate-form {
@@ -1015,7 +1046,7 @@ html[data-gate="open"] .gate {
 
 .gate-error {
   min-height: 1.3em;
-  margin: 12px 0 0;
+  margin: 10px 0 0;
   font-size: 0.88rem;
   color: #c0563c;
 }

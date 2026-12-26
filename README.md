@@ -3,7 +3,7 @@
 연구 빼고 이것저것 적는 잡학 블로그. Jekyll + GitHub Pages로 돌아갑니다.
 
 - 사이트: <https://wheee88.github.io/blog/>
-- 사이트는 이름을 입력해야 열리는 잠금 화면 뒤에 있고, 검색엔진에는 노출하지 않습니다(noindex, robots.txt).
+- 사이트는 간단한 랜덤 퀴즈를 맞히면 열리는 잠금 화면 뒤에 있고, 검색엔진에는 노출하지 않습니다(noindex, robots.txt).
 
 ## 구조
 
