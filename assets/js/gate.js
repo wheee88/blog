@@ -136,13 +136,18 @@
     }
   }
 
+  /* 단위(개·명·가지·분·달 등)가 붙어도 같은 답으로 본다. (예: "12"와 "12개월") */
+  function answerKey(value) {
+    return normalizeAnswer(value).replace(/(개월|가지|시간|분|명|개|달|일|도|초|년|살)$/, '');
+  }
+
   function isQuizAnswer(value) {
     var question = QUESTIONS[currentIndex];
     if (!question) return false;
-    var given = normalizeAnswer(value);
+    var given = answerKey(value);
     if (!given) return false;
     return question.a.some(function (answer) {
-      return normalizeAnswer(answer) === given;
+      return answerKey(answer) === given;
     });
   }
 
