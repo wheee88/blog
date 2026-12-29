@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:29:34.442Z",
+  "generatedAt": "2026-12-29T15:40:12.006Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2026-12-29T15:29:30.884Z",
-    "timeOfDay": 12217,
+    "updatedAt": "2026-12-29T15:40:11.063Z",
+    "timeOfDay": 1017,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1449,13 +1449,13 @@
       "gasDerateRaw": 1,
       "gasDerateFloor": 0.6,
       "nominalBaseKw": 1050,
-      "solarKw": 147,
-      "solarFactor": 0.204,
-      "essKw": 329,
+      "solarKw": 3,
+      "solarFactor": 0.004,
+      "essKw": 473,
       "totalAvailableKw": 1526
     },
     "ess": {
-      "socKwh": 12.7,
+      "socKwh": 9.2,
       "capacityKwh": 1600,
       "mode": "DISCHARGE"
     },
@@ -2109,13 +2109,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-29T15:29:34.385Z"
+      "updatedAt": "2026-12-29T15:40:09.642Z"
     },
     {
       "role": "BuilderBot1",
-      "task": "patrol",
-      "reason": "전력·수도·가스 설비 예방 순찰",
-      "district": "residential",
+      "task": "patrol_water_gas",
+      "reason": "유틸리티 지구 수도·가스 펌프·밸브 예방 순찰",
+      "district": "utility",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2124,7 +2124,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-29T15:29:33.684Z"
+      "updatedAt": "2026-12-29T15:39:59.593Z"
     },
     {
       "role": "BuilderBot2",
@@ -2139,13 +2139,13 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-29T15:29:21.274Z"
+      "updatedAt": "2026-12-29T15:40:03.368Z"
     },
     {
       "role": "MinerBot1",
-      "task": "patrol_water_gas",
-      "reason": "상업 지구 수도·가스 펌프·밸브 예방 순찰",
-      "district": "commercial",
+      "task": "patrol",
+      "reason": "전력·수도·가스 설비 예방 순찰",
+      "district": "residential",
       "operationMode": "O&M",
       "generation": 4,
       "completed": false,
@@ -2154,7 +2154,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-29T15:29:27.800Z"
+      "updatedAt": "2026-12-29T15:40:00.277Z"
     },
     {
       "role": "MinerBot2",
@@ -2169,7 +2169,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2026-12-29T15:29:25.165Z"
+      "updatedAt": "2026-12-29T15:39:57.483Z"
     }
   ]
 }
