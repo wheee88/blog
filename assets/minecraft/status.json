@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:09:45.010Z",
+  "generatedAt": "2027-01-02T12:20:20.989Z",
   "dashboardUrl": "http://localhost:3007",
   "plan": {
     "version": 4,
@@ -1433,8 +1433,8 @@
     }
   },
   "grid": {
-    "updatedAt": "2027-01-02T12:09:36.171Z",
-    "timeOfDay": 12317,
+    "updatedAt": "2027-01-02T12:20:16.278Z",
+    "timeOfDay": 1117,
     "phase": 4,
     "completedPhases": [
       0,
@@ -1449,13 +1449,13 @@
       "gasDerateRaw": 1,
       "gasDerateFloor": 0.6,
       "nominalBaseKw": 1050,
-      "solarKw": 128,
-      "solarFactor": 0.178,
-      "essKw": 348,
+      "solarKw": 22,
+      "solarFactor": 0.031,
+      "essKw": 454,
       "totalAvailableKw": 1526
     },
     "ess": {
-      "socKwh": 10.9,
+      "socKwh": 9.2,
       "capacityKwh": 1600,
       "mode": "DISCHARGE"
     },
@@ -2109,7 +2109,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2027-01-02T12:09:40.264Z"
+      "updatedAt": "2027-01-02T12:20:20.451Z"
     },
     {
       "role": "BuilderBot1",
@@ -2124,7 +2124,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2027-01-02T12:09:37.397Z"
+      "updatedAt": "2027-01-02T12:20:18.589Z"
     },
     {
       "role": "BuilderBot2",
@@ -2139,7 +2139,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2027-01-02T12:09:39.408Z"
+      "updatedAt": "2027-01-02T12:20:14.389Z"
     },
     {
       "role": "MinerBot1",
@@ -2154,7 +2154,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2027-01-02T12:09:30.570Z"
+      "updatedAt": "2027-01-02T12:20:06.382Z"
     },
     {
       "role": "MinerBot2",
@@ -2169,7 +2169,7 @@
       "totalPlaced": null,
       "deliveries": null,
       "resets": 0,
-      "updatedAt": "2027-01-02T12:09:40.483Z"
+      "updatedAt": "2027-01-02T12:20:17.983Z"
     }
   ]
 }
